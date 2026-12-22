@@ -59,7 +59,6 @@
   <channel id="band-sports.br">
     <display-name lang="pt">Band Sports</display-name>
     <display-name lang="pt">BAND SPORTS FHD</display-name>
-    <display-name lang="pt">BAND SPORTS FHD H.265</display-name>
     <display-name lang="pt">BAND SPORTS HD</display-name>
     <display-name lang="pt">BAND SPORTS HD ¹</display-name>
     <icon src="https://i.imgur.com/EuPvzJe.png" />
@@ -72,7 +71,6 @@
     <display-name lang="pt">BAND RJ</display-name>
     <display-name lang="pt">BAND RS HD</display-name>
     <display-name lang="pt">BAND SP HD</display-name>
-    <display-name lang="pt">BAND SP HD ¹</display-name>
     <display-name lang="pt">BR: BAND SPORT</display-name>
     <icon src="https://i.imgur.com/CFuGcIQ.png" />
   </channel>
@@ -159,7 +157,6 @@
   </channel>
   <channel id="discovery-kids.br">
     <display-name lang="pt">Discovery Kids</display-name>
-    <display-name lang="pt">BR: DISCOVERY KIDS</display-name>
     <display-name lang="pt">DISCOVERY KIDS FHD</display-name>
     <display-name lang="pt">DISCOVERY KIDS FHD H.265</display-name>
     <display-name lang="pt">DISCOVERY KIDS HD</display-name>
@@ -207,7 +204,7 @@
     <display-name lang="pt">DISCOVERY WORLD HD</display-name>
     <display-name lang="pt">DISCOVERY WORLD HD ²</display-name>
     <display-name lang="pt">DISCOVERY WORLD HD ¹</display-name>
-    <icon src="https://i.imgur.com/yNFmUkE.png" />
+    <icon src="http://1.bp.blogspot.com/-nb1EQ-vyLXg/Xk70RwCpZSI/AAAAAAAACEM/6W2YKWTTrLEyrgWbh52Q7ixjjsGSlWnhgCLcBGAsYHQ/s1600/discoveryworld.png" />
   </channel>
   <channel id="e.br">
     <display-name lang="pt">E!</display-name>
@@ -216,14 +213,8 @@
     <display-name lang="pt">E! HD</display-name>
     <icon src="https://i.imgur.com/TWFDkap.png" />
   </channel>
-  <channel id="espn-2.br">
-    <display-name lang="pt">ESPN 2</display-name>
-    <display-name lang="pt">ESPN 2 FHD H.265</display-name>
-    <icon src="https://www.clarotvmais.com.br/img/channels/espn_2.png" />
-  </channel>
   <channel id="espn-3.br">
     <display-name lang="pt">ESPN 3 HD</display-name>
-    <display-name lang="pt">ESPN 3</display-name>
     <display-name lang="pt">ESPN 3 FHD</display-name>
     <display-name lang="pt">ESPN 3 FHD*</display-name>
     <icon src="https://www.clarotvmais.com.br/img/channels/espn_3.png" />
@@ -251,7 +242,6 @@
     <display-name lang="pt">ESPN FHD H.265</display-name>
     <display-name lang="pt">ESPN HD</display-name>
     <display-name lang="pt">ESPN HD ²</display-name>
-    <display-name lang="pt">ESPN HD ¹</display-name>
     <icon src="https://www.clarotvmais.com.br/img/channels/espn.png" />
   </channel>
   <channel id="fish-tv.br">
@@ -280,7 +270,6 @@
   <channel id="globo.br">
     <display-name lang="pt">Globo HD</display-name>
     <display-name lang="pt">GLOBO 4K</display-name>
-    <display-name lang="pt">GLOBO AMAZONICA MANAUS HD</display-name>
     <display-name lang="pt">GLOBO BOA VISTA RORAIMA HD</display-name>
     <display-name lang="pt">GLOBO CENTRO AMERICA HD</display-name>
     <display-name lang="pt">GLOBO DIVINÓPOLIS HD</display-name>
@@ -294,19 +283,14 @@
     <display-name lang="pt">GLOBO NORDESTE FHD</display-name>
     <display-name lang="pt">GLOBO NORDESTE HD</display-name>
     <display-name lang="pt">GLOBO NSC FLORIANÓPOLIS FHD</display-name>
-    <display-name lang="pt">GLOBO NSC FLORIANÓPOLIS HD</display-name>
     <display-name lang="pt">GLOBO NSC TV BLUMENAU FHD</display-name>
     <display-name lang="pt">GLOBO NSC TV BLUMENAU HD</display-name>
     <display-name lang="pt">GLOBO RBS SANTA CRUZ FHD</display-name>
     <display-name lang="pt">GLOBO RBS SANTA CRUZ HD</display-name>
     <display-name lang="pt">GLOBO RBS TV PELOTAS FHD</display-name>
     <display-name lang="pt">GLOBO RBS TV PORTO ALEGRE FHD</display-name>
-    <display-name lang="pt">GLOBO RBS TV PORTO ALEGRE HD</display-name>
     <display-name lang="pt">GLOBO RBS TV SANTA MARIA HD</display-name>
     <display-name lang="pt">GLOBO RBS TV URUGUAIANA HD</display-name>
-    <display-name lang="pt">GLOBO RJ INTER TV ALTO LITORAL FHD</display-name>
-    <display-name lang="pt">GLOBO RPC CURITIBA FHD</display-name>
-    <display-name lang="pt">GLOBO RPC CURITIBA HD</display-name>
     <display-name lang="pt">GLOBO SP H.265</display-name>
     <display-name lang="pt">GLOBO SP HD</display-name>
     <display-name lang="pt">GLOBO SÃO JOSÉ DO RIO PRETO HD</display-name>
@@ -330,7 +314,6 @@
     <display-name lang="pt">GLOBO TV OESTE HD</display-name>
     <display-name lang="pt">GLOBO TV PARINTINS HD</display-name>
     <display-name lang="pt">GLOBO TV RBS BAGÉ HD</display-name>
-    <display-name lang="pt">GLOBO TV SUDOESTE FHD</display-name>
     <display-name lang="pt">GLOBO TV TEM ITAPETININGA HD</display-name>
     <display-name lang="pt">GLOBO TV TEM SOROCABA HD</display-name>
     <display-name lang="pt">GLOBO TV TEM TAUBATÉ HD</display-name>
@@ -539,7 +522,6 @@
     <display-name lang="pt">BR: PREMIERE 4</display-name>
     <display-name lang="pt">PREMIERE 4 FHD</display-name>
     <display-name lang="pt">PREMIERE 4 FHD ¹</display-name>
-    <display-name lang="pt">PREMIERE 4 HD</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Sky_Cinema_Fun_DE_Logo_2020.svg/960px-Sky_Cinema_Fun_DE_Logo_2020.svg.png" />
   </channel>
   <channel id="premiere-5.br">
@@ -566,15 +548,12 @@
   <channel id="premiere-clubes.br">
     <display-name lang="pt">Premiere Clubes HD</display-name>
     <display-name lang="pt">BR: PREMIERE CLUBES</display-name>
-    <display-name lang="pt">PREMIERE CLUBES</display-name>
-    <display-name lang="pt">PREMIERE CLUBES 4K</display-name>
     <display-name lang="pt">PREMIERE CLUBES FHD ²</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png" />
   </channel>
   <channel id="record-news.br">
     <display-name lang="pt">Record News</display-name>
     <display-name lang="pt">BR: RECORD NEWS</display-name>
-    <display-name lang="pt">RECORD NEWS FHD</display-name>
     <display-name lang="pt">RECORD NEWS HD ¹</display-name>
     <icon src="https://www.clarotvmais.com.br/img/channels/record_news.png" />
   </channel>
@@ -591,10 +570,8 @@
     <display-name lang="pt">RECORD RJ</display-name>
     <display-name lang="pt">RECORD RJ HD</display-name>
     <display-name lang="pt">RECORD RS HD</display-name>
-    <display-name lang="pt">RECORD RS HD ¹</display-name>
     <display-name lang="pt">RECORD SANTA CATARINA HD</display-name>
     <display-name lang="pt">RECORD SANTA CATARINA HD¹</display-name>
-    <display-name lang="pt">RECORD SP FHD</display-name>
     <display-name lang="pt">RECORD SP HD ¹</display-name>
     <display-name lang="pt">RECORD TV PARANA HD</display-name>
     <icon src="https://i.imgur.com/sz9gTTr.png" />
@@ -606,7 +583,6 @@
   </channel>
   <channel id="rede-tv.br">
     <display-name lang="pt">Rede TV HD</display-name>
-    <display-name lang="pt">BR: REDE TV</display-name>
     <display-name lang="pt">REDETV FHD</display-name>
     <display-name lang="pt">REDETV FHD ¹</display-name>
     <display-name lang="pt">REDETV HD</display-name>
@@ -679,7 +655,6 @@
     <display-name lang="pt">SPORTV FHD</display-name>
     <display-name lang="pt">SPORTV HD</display-name>
     <display-name lang="pt">SPORTV HD ²</display-name>
-    <display-name lang="pt">SPORTV HD ¹</display-name>
     <icon src="https://i.postimg.cc/gr9x3z71/Spor-TV-2021.png" />
   </channel>
   <channel id="studio-universal.br">
@@ -690,11 +665,6 @@
     <display-name lang="pt">STUDIO UNIVERSAL HD ²</display-name>
     <display-name lang="pt">STUDIO UNIVERSAL HD ¹</display-name>
     <icon src="http://1.bp.blogspot.com/-HwBnoP0mT_M/XmQbJQxtOmI/AAAAAAAACSY/iYDILTxas0AX_cw4uES3H3Pqb9S7aIGPgCK4BGAYYCw/s400/STUDIO.png" />
-  </channel>
-  <channel id="syfy.br">
-    <display-name lang="pt">Syfy HD</display-name>
-    <display-name lang="pt">BR: SYFY</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/syfy.png" />
   </channel>
   <channel id="tbs.br">
     <display-name lang="pt">TBS</display-name>
@@ -757,7 +727,6 @@
   </channel>
   <channel id="tlc.br">
     <display-name lang="pt">TLC</display-name>
-    <display-name lang="pt">BR: DISCOVERY TLC</display-name>
     <display-name lang="pt">DISCOVERY TLC</display-name>
     <display-name lang="pt">DISCOVERY TLC FHD</display-name>
     <display-name lang="pt">DISCOVERY TLC FHD H.265</display-name>
@@ -6985,11 +6954,6 @@
     <title lang="pt">Skin A&amp;E</title>
     <category lang="pt">Séries</category>
   </programme>
-  <programme start="20261222211400 +0000" stop="20261222212500 +0000" channel="discovery-kids.br">
-    <title lang="pt">Hello Kitty Super Style</title>
-    <desc lang="pt">O novo smoothie do Nori virou febre! Ele está super atarefado, mas graças à Chef Kitty, que assume o comando, ele pode tirar uma folga merecida.</desc>
-    <category lang="pt">Desenho</category>
-  </programme>
   <programme start="20261222212500 +0000" stop="20261222213600 +0000" channel="discovery-kids.br">
     <title lang="pt">Hello Kitty Super Style</title>
     <desc lang="pt">Quando Kitty descobre que Pinky está triste, embarca em uma missão para alegrála.</desc>
@@ -9586,170 +9550,6 @@
   <programme start="20261224022000 +0000" stop="20261224034500 +0000" channel="e.br">
     <title lang="pt">Ilha Do Amor</title>
   </programme>
-  <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - NFL: Denver Broncos x Las Vegas Raiders</title>
-    <desc lang="pt">Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano.</desc>
-  </programme>
-  <programme start="20261222220000 +0000" stop="20261222222000 +0000" channel="espn-2.br">
-    <title lang="pt">Sportscenter Abre o Jogo - Ao Vivo</title>
-    <desc lang="pt">Abertura da transmissão das grandes competições esportivas. Análises completas, materiais exclusivos e todas as últimas notícias sobre o evento que virá a seguir.</desc>
-  </programme>
-  <programme start="20261222222000 +0000" stop="20261223003000 +0000" channel="espn-2.br">
-    <title lang="pt">NBB: Unifacisa x Pato Basquete - Ao Vivo</title>
-    <desc lang="pt">O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação.</desc>
-  </programme>
-  <programme start="20261223003000 +0000" stop="20261223010000 +0000" channel="espn-2.br">
-    <title lang="pt">Show da Rodada da Premier League</title>
-    <desc lang="pt">Fique por dentro de tudo o que aconteceu na última rodada da Premier League, o Campeonato Inglês de futebol. Todos os gols e os principais lances da liga mais assistida ao redor do mundo.</desc>
-  </programme>
-  <programme start="20261223010000 +0000" stop="20261223033000 +0000" channel="espn-2.br">
-    <title lang="pt">NHL: Los Angeles Kings x Minnesota Wild - Ao Vivo</title>
-    <desc lang="pt">Toda a adrenalina da melhor liga de hóquei no gelo do planeta, com equipes dos Estados Unidos e Canadá disputando a Stanley Cup.</desc>
-  </programme>
-  <programme start="20261223033000 +0000" stop="20261223043000 +0000" channel="espn-2.br">
-    <title lang="pt">Sportscenter</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-  </programme>
-  <programme start="20261223043000 +0000" stop="20261223063000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - Logroño United x Barcelona</title>
-    <desc lang="pt">Logroño United e Barcelona se enfrentam pela oitavas da Copa da Rainha no Estádio Municipal Las Gaunas, Espanha.</desc>
-  </programme>
-  <programme start="20261223063000 +0000" stop="20261223083000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - Famalicão x Porto</title>
-    <desc lang="pt">Famalicão e Porto jogam pela 15ª rodada do Primeiro Turno do Campeonato Português, no Municipal de Famalicão, em Vila Nova de Famalicão, Portugal.</desc>
-  </programme>
-  <programme start="20261223083000 +0000" stop="20261223090000 +0000" channel="espn-2.br">
-    <title lang="pt">Show da Rodada da Premier League</title>
-    <desc lang="pt">Fique por dentro de tudo o que aconteceu na última rodada da Premier League, o Campeonato Inglês de futebol. Todos os gols e os principais lances da liga mais assistida ao redor do mundo.</desc>
-  </programme>
-  <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="espn-2.br">
-    <title lang="pt">Sportscenter</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-  </programme>
-  <programme start="20261223100000 +0000" stop="20261223110000 +0000" channel="espn-2.br">
-    <title lang="pt">Sportscenter</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-  </programme>
-  <programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - NFL: Denver Broncos x Las Vegas Raiders</title>
-    <desc lang="pt">Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano.</desc>
-  </programme>
-  <programme start="20261223120000 +0000" stop="20261223143000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - NBA: Denver Nuggets x La Clippers</title>
-    <desc lang="pt">As estrelas do basquete mostram suas habilidades na melhor liga do mundo. Jogos incríveis com emoção garantida.</desc>
-  </programme>
-  <programme start="20261223143000 +0000" stop="20261223163000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - Roma x Juventus</title>
-    <desc lang="pt">Roma e Juventus jogam pela 16ª rodada do Primeiro Turno do Campeonato Italiano, no Olímpico de Roma, em Roma, Itália.</desc>
-  </programme>
-  <programme start="20261223163000 +0000" stop="20261223173000 +0000" channel="espn-2.br">
-    <title lang="pt">Sportscenter</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-  </programme>
-  <programme start="20261223173000 +0000" stop="20261223192000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - NBB: Unifacisa x Pato Basquete</title>
-    <desc lang="pt">O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação.</desc>
-  </programme>
-  <programme start="20261223192000 +0000" stop="20261223211500 +0000" channel="espn-2.br">
-    <title lang="pt">VT - Milan x Como</title>
-    <desc lang="pt">Milan e Como jogam pela 16ª rodada do Primeiro Turno do Campeonato Italiano, no San Siro, em Milão, Itália.</desc>
-  </programme>
-  <programme start="20261223211500 +0000" stop="20261223213000 +0000" channel="espn-2.br">
-    <title lang="pt">Momento CBTênis</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-  </programme>
-  <programme start="20261223213000 +0000" stop="20261223223000 +0000" channel="espn-2.br">
-    <title lang="pt">Hipismo: Chi Geneva</title>
-    <desc lang="pt">Os grandes torneios do hipismo mundial estão aqui nos canais ESPN.</desc>
-  </programme>
-  <programme start="20261223223000 +0000" stop="20261223225000 +0000" channel="espn-2.br">
-    <title lang="pt">Sportscenter Abre o Jogo - Ao Vivo</title>
-    <desc lang="pt">Abertura da transmissão das grandes competições esportivas. Análises completas, materiais exclusivos e todas as últimas notícias sobre o evento que virá a seguir.</desc>
-  </programme>
-  <programme start="20261223225000 +0000" stop="20261224010000 +0000" channel="espn-2.br">
-    <title lang="pt">NBB: Corinthians x Minas - Ao Vivo</title>
-    <desc lang="pt">O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação.</desc>
-  </programme>
-  <programme start="20261224010000 +0000" stop="20261224030000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - Arsenal x Manchester United</title>
-    <desc lang="pt">Arsenal e Manchester United jogam pela 16ª rodada do Primeiro Turno da Campeonato Premier League, no Arsenal Stadium, em Londres, Reino Unido.</desc>
-  </programme>
-  <programme start="20261224030000 +0000" stop="20261224033000 +0000" channel="espn-2.br">
-    <title lang="pt">Show da Rodada da Premier League</title>
-    <desc lang="pt">Fique por dentro de tudo o que aconteceu na última rodada da Premier League, o Campeonato Inglês de futebol. Todos os gols e os principais lances da liga mais assistida ao redor do mundo.</desc>
-  </programme>
-  <programme start="20261224033000 +0000" stop="20261224043000 +0000" channel="espn-2.br">
-    <title lang="pt">Sportscenter</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-  </programme>
-  <programme start="20261224043000 +0000" stop="20261224063000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - Frosinone x Lazio</title>
-    <desc lang="pt">Frosinone e Lazio jogam pela 16ª rodada do Primeiro Turno do Campeonato Italiano, no Benito Stirpe, em Frosinone, Itália.</desc>
-  </programme>
-  <programme start="20261224063000 +0000" stop="20261224083000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - Rio Ave x Benfica</title>
-    <desc lang="pt">É a divisão de elite do futebol português e um dos maiores campeonatos da Europa. Acompanhe 18 clubes na luta pelo título e pelas vagas nas competições do continente.</desc>
-  </programme>
-  <programme start="20261224083000 +0000" stop="20261224090000 +0000" channel="espn-2.br">
-    <title lang="pt">Show da Rodada da EFL</title>
-    <desc lang="pt">Assista a todos os destaques de todas as partidas da rodada da 2ª Divisão do futebol da Inglaterra.</desc>
-  </programme>
-  <programme start="20261224090000 +0000" stop="20261224100000 +0000" channel="espn-2.br">
-    <title lang="pt">Sportscenter</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-  </programme>
-  <programme start="20261224100000 +0000" stop="20261224110000 +0000" channel="espn-2.br">
-    <title lang="pt">Sportscenter</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-  </programme>
-  <programme start="20261224110000 +0000" stop="20261224120000 +0000" channel="espn-2.br">
-    <title lang="pt">Bola da Vez: Hugo Jorge Bravo</title>
-    <desc lang="pt">O principal programa de entrevistas dos canais ESPN recebe grandes nomes do esporte nacional e internacional, que respondem às perguntas da bancada de entrevistadores.</desc>
-  </programme>
-  <programme start="20261224120000 +0000" stop="20261224140000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - NBB: Corinthians x Minas</title>
-    <desc lang="pt">O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação.</desc>
-  </programme>
-  <programme start="20261224140000 +0000" stop="20261224143000 +0000" channel="espn-2.br">
-    <title lang="pt">Show da Rodada do Italiano</title>
-    <desc lang="pt">O melhor resumo dos gols da Série A italiana logo depois de cada partida.</desc>
-  </programme>
-  <programme start="20261224143000 +0000" stop="20261224163000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - Chelsea x Aston Villa</title>
-    <desc lang="pt">Chelsea e Aston Villa jogam pela 16ª rodada do Primeiro Turno da Campeonato Premier League, no Stamford Bridge, em Londres, Reino Unido.</desc>
-  </programme>
-  <programme start="20261224163000 +0000" stop="20261224183000 +0000" channel="espn-2.br">
-    <title lang="pt">Adios Apache: Amistoso de Despedida de Carlos Tevez - Ao Vivo</title>
-    <category lang="pt">Esporte</category>
-  </programme>
-  <programme start="20261224163000 +0000" stop="20261224183000 +0000" channel="espn-2.br">
-    <title lang="pt">Amistoso de Despedida de Carlos Tevez - Ao Vivo</title>
-    <desc lang="pt">Adios Apache Amistoso de Despedida de Carlos Tevez jogam no .</desc>
-  </programme>
-  <programme start="20261224183000 +0000" stop="20261224193000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - NFL: New England Patriots x Kansas City Chiefs</title>
-    <desc lang="pt">Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano.</desc>
-  </programme>
-  <programme start="20261224193000 +0000" stop="20261224203000 +0000" channel="espn-2.br">
-    <title lang="pt">Futebol Americano Universitário: Wyoming x Tulane - Ao Vivo</title>
-    <category lang="pt">Esporte</category>
-  </programme>
-  <programme start="20261224193000 +0000" stop="20261224203000 +0000" channel="espn-2.br">
-    <title lang="pt">Wyoming x Tulane - Ao Vivo</title>
-    <desc lang="pt">As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor liga de futebol americano do mundo.</desc>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224230000 +0000" channel="espn-2.br">
-    <title lang="pt">Futebol Americano Universitário: Wyoming x Tulane - Ao Vivo</title>
-    <category lang="pt">Esporte</category>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224230000 +0000" channel="espn-2.br">
-    <title lang="pt">Wyoming x Tulane - Ao Vivo</title>
-    <desc lang="pt">As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor liga de futebol americano do mundo.</desc>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225010000 +0000" channel="espn-2.br">
-    <title lang="pt">ESPN Filmes: 30 for 30: Give Me The Ball!</title>
-    <desc lang="pt">Os melhores documentários esportivos da ESPN.</desc>
-  </programme>
   <programme start="20261222193000 +0000" stop="20261222220000 +0000" channel="espn-3.br">
     <title lang="pt">Delaware x Miami (OH) - Ao Vivo</title>
     <desc lang="pt">As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor liga de futebol americano do mundo.</desc>
@@ -11040,10 +10840,6 @@
     <title lang="pt">GloboNews Em Pauta</title>
     <category lang="pt">Jornalismo</category>
   </programme>
-  <programme start="20261222200500 +0000" stop="20261222212500 +0000" channel="globo.br">
-    <title lang="pt">Vale a Pena Ver de Novo: A Dona do Pedaço</title>
-    <category lang="pt">Variedades</category>
-  </programme>
   <programme start="20261222212500 +0000" stop="20261222221000 +0000" channel="globo.br">
     <title lang="pt">Lá na Minha Terra</title>
     <category lang="pt">Variedades</category>
@@ -12093,9 +11889,6 @@
   <programme start="20261224231500 +0000" stop="20261224233800 +0000" channel="gloob.br">
     <title lang="pt">Miraculous - As Aventuras de Ladybug</title>
     <category lang="pt">Infantil</category>
-  </programme>
-  <programme start="20261222212000 +0000" stop="20261222212500 +0000" channel="gloobinho.br">
-    <title lang="pt">Conta Comigo</title>
   </programme>
   <programme start="20261222212500 +0000" stop="20261222213000 +0000" channel="gloobinho.br">
     <title lang="pt">Conta Comigo</title>
@@ -15557,10 +15350,6 @@
     <title lang="pt">Jornal Jovem Pan</title>
     <desc lang="pt">Resumo do dia e antecipação das notícias da manhã seguinte, com análises e um panorama amplo dos fatos.</desc>
   </programme>
-  <programme start="20261222210000 +0000" stop="20261222212500 +0000" channel="lifetime.br">
-    <title lang="pt">Mapa Das Estrelas</title>
-    <category lang="pt">Séries</category>
-  </programme>
   <programme start="20261222212500 +0000" stop="20261222215000 +0000" channel="lifetime.br">
     <title lang="pt">Mapa Das Estrelas</title>
     <category lang="pt">Séries</category>
@@ -15852,11 +15641,6 @@
   <programme start="20261224220000 +0000" stop="20261225000000 +0000" channel="megapix.br">
     <title lang="pt">Minha Mãe É Uma Peça 3</title>
     <category lang="pt">Filme</category>
-  </programme>
-  <programme start="20261222205900 +0000" stop="20261222212500 +0000" channel="modo-viagem.br">
-    <title lang="pt">Singulares</title>
-    <desc lang="pt">"Conheça o lado mais autêntico de Ibiza com Lucas Fernandes, além de suas famosas festas. Explore a história da ilha, seus mercados hippies e as praias paradisíacas.".</desc>
-    <category lang="pt">Viagem</category>
   </programme>
   <programme start="20261222212500 +0000" stop="20261222215100 +0000" channel="modo-viagem.br">
     <title lang="pt">Ruas Mundo Afora</title>
@@ -16561,11 +16345,6 @@
     <title lang="pt">COMUNICADO IMPORTANTE</title>
     <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
     <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261222205900 +0000" stop="20261222212700 +0000" channel="off.br">
-    <title lang="pt">Kaiak</title>
-    <desc lang="pt">Em Queensland, na Austrália, Pedro Oliva, Ben Stokesberry e Chris Korbulic exploram as cachoeiras locais, se aventuram em algumas ondas e se divertem saltando de um penhasco de vinte metros.</desc>
-    <category lang="pt">Aventura</category>
   </programme>
   <programme start="20261222212700 +0000" stop="20261222215500 +0000" channel="off.br">
     <title lang="pt">Kaiak</title>
@@ -19319,6 +19098,10 @@
     <title lang="pt">Missa do Santuário da Vida</title>
     <category lang="pt">Variedades</category>
   </programme>
+  <programme start="20261224232500 +0000" stop="20261224233000 +0000" channel="rede-vida.br">
+    <title lang="pt">Crônicas de Fé e Afeto</title>
+    <category lang="pt">Variedades</category>
+  </programme>
   <programme start="20261222210500 +0000" stop="20261222213500 +0000" channel="rit-tv.br">
     <title lang="pt">No Cair Da Tarde</title>
     <desc lang="pt">No Cair da Tarde é um programa que apresenta orações ao vivo e testemunhos com o Pastor Maiquel Marques.</desc>
@@ -20927,191 +20710,6 @@
     <title lang="pt">Um Natal para a Família</title>
     <category lang="pt">Filme</category>
   </programme>
-  <programme start="20261222211000 +0000" stop="20261222220000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261222220000 +0000" stop="20261222225000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261222225000 +0000" stop="20261222234000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261222234000 +0000" stop="20261223003000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223003000 +0000" stop="20261223012000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223012000 +0000" stop="20261223021000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223021000 +0000" stop="20261223030000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223030000 +0000" stop="20261223060000 +0000" channel="syfy.br">
-    <title lang="pt">Joias Vip</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223060000 +0000" stop="20261223064500 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-    <desc lang="pt">Quando um reporter de jornal é atingido enquanto pegava carona com Jamie e Eddie na patrulha, Frank coloca Danny e Baez para procurar o atirador.</desc>
-    <category lang="pt">Ação</category>
-  </programme>
-  <programme start="20261223064500 +0000" stop="20261223073000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-    <desc lang="pt">Erin descobre que um de seus informantes pode perder a proteção à testemunha por falar a verdade sobre um assassinato.</desc>
-    <category lang="pt">Ação</category>
-  </programme>
-  <programme start="20261223073000 +0000" stop="20261223081500 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-    <desc lang="pt">Danny se junta na procura por dois fugitivos depois que um deles alega ser inocente.</desc>
-    <category lang="pt">Ação</category>
-  </programme>
-  <programme start="20261223081500 +0000" stop="20261223090000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223090000 +0000" stop="20261223094500 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223094500 +0000" stop="20261223103000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223103000 +0000" stop="20261223111500 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223111500 +0000" stop="20261223120000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223120000 +0000" stop="20261223125000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223125000 +0000" stop="20261223134000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223134000 +0000" stop="20261223143000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223143000 +0000" stop="20261223152000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223152000 +0000" stop="20261223161000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223161000 +0000" stop="20261223170000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223170000 +0000" stop="20261223175000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223175000 +0000" stop="20261223184000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223184000 +0000" stop="20261223193000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223193000 +0000" stop="20261223202000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223202000 +0000" stop="20261223211000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223211000 +0000" stop="20261223220000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223220000 +0000" stop="20261223225000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223225000 +0000" stop="20261223234000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223234000 +0000" stop="20261224003000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224003000 +0000" stop="20261224012000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224012000 +0000" stop="20261224021000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224021000 +0000" stop="20261224030000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224030000 +0000" stop="20261224060000 +0000" channel="syfy.br">
-    <title lang="pt">Joias Vip</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224060000 +0000" stop="20261224064500 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224064500 +0000" stop="20261224073000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224073000 +0000" stop="20261224081500 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224081500 +0000" stop="20261224090000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224090000 +0000" stop="20261224094500 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224094500 +0000" stop="20261224103000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224103000 +0000" stop="20261224111500 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224111500 +0000" stop="20261224120000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224120000 +0000" stop="20261224125000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224125000 +0000" stop="20261224134000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224134000 +0000" stop="20261224143000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224143000 +0000" stop="20261224152000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224152000 +0000" stop="20261224161000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224161000 +0000" stop="20261224170000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224170000 +0000" stop="20261224175000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224175000 +0000" stop="20261224184000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224184000 +0000" stop="20261224193000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224193000 +0000" stop="20261224202000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224202000 +0000" stop="20261224211000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224211000 +0000" stop="20261224220000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224225000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224225000 +0000" stop="20261224234000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261222204000 +0000" stop="20261222212800 +0000" channel="tbs.br">
-    <title lang="pt">Um Milagre</title>
-    <category lang="pt">Séries</category>
-  </programme>
   <programme start="20261222212800 +0000" stop="20261222221600 +0000" channel="tbs.br">
     <title lang="pt">Amor Sem Fim</title>
     <category lang="pt">Séries</category>
@@ -21414,11 +21012,6 @@
   </programme>
   <programme start="20261224010000 +0000" stop="20261224030300 +0000" channel="tcm.br">
     <title lang="pt">A Colina dos Homens Perdidos</title>
-  </programme>
-  <programme start="20261222212000 +0000" stop="20261222212500 +0000" channel="telecine-action.br">
-    <title lang="pt">Preview No Action</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <category lang="pt">Diversos</category>
   </programme>
   <programme start="20261222212500 +0000" stop="20261222232000 +0000" channel="telecine-action.br">
     <title lang="pt">O Último Caçador De Bruxas</title>
@@ -21964,10 +21557,6 @@
   </programme>
   <programme start="20261224231500 +0000" stop="20261225010000 +0000" channel="telecine-pipoca.br">
     <title lang="pt">Policial Em Apuros 2</title>
-    <category lang="pt">Filme</category>
-  </programme>
-  <programme start="20261222195000 +0000" stop="20261222212500 +0000" channel="telecine-premium.br">
-    <title lang="pt">A Fera do Pântano</title>
     <category lang="pt">Filme</category>
   </programme>
   <programme start="20261222212500 +0000" stop="20261222231000 +0000" channel="telecine-premium.br">
@@ -22574,11 +22163,6 @@
   <programme start="20261224230100 +0000" stop="20261224234500 +0000" channel="tlc.br">
     <title lang="pt">90 Dias Para Casar - Reino Unido</title>
     <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261222204000 +0000" stop="20261222212800 +0000" channel="tnt-novelas.br">
-    <title lang="pt">Um Milagre</title>
-    <desc lang="pt">Gracias a un video viral, Ali se gana un nuevo apodo y una nueva oportunidad. Nazli se involucra demasiado con un paciente y paga caro las consecuencias.</desc>
-    <category lang="pt">Drama</category>
   </programme>
   <programme start="20261222212800 +0000" stop="20261222221600 +0000" channel="tnt-novelas.br">
     <title lang="pt">Amor Sem Fim</title>
@@ -24370,6 +23954,10 @@
     <category lang="pt">Infantil</category>
   </programme>
   <programme start="20261224231700 +0000" stop="20261224232800 +0000" channel="tooncast.br">
+    <title lang="pt">Meu Amigo da Escola é um Macaco</title>
+    <category lang="pt">Infantil</category>
+  </programme>
+  <programme start="20261224232800 +0000" stop="20261224234100 +0000" channel="tooncast.br">
     <title lang="pt">Meu Amigo da Escola é um Macaco</title>
     <category lang="pt">Infantil</category>
   </programme>
@@ -26931,10 +26519,6 @@
   </programme>
   <programme start="20261224231500 +0000" stop="20261224233000 +0000" channel="tv-ra-tim-bum.br">
     <title lang="pt">Yoga Com Histórias</title>
-  </programme>
-  <programme start="20261222182000 +0000" stop="20261222212500 +0000" channel="tv-senado.br">
-    <title lang="pt">Sessão Plenária: Sessão do Senado</title>
-    <category lang="pt">Variedades</category>
   </programme>
   <programme start="20261222212500 +0000" stop="20261222223000 +0000" channel="tv-senado.br">
     <title lang="pt">Sessão Plenária: Sessão do Senado</title>
