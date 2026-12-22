@@ -1,10 +1,19 @@
 #!/usr/bin/env python3
-"""Gera epg.xml, epg.xml.gz e Canais.m3u com XMLTV valido e tvg-id alinhado.
+"""Gera epg.xml, epg.xml.gz e Canais.m3u (TV ao vivo BR unificada e sem links mortos).
 
-Le diretamente os feeds XMLTV abertos (epgshare01 BR1/BR2), preserva sinopses
-(<desc>), subtitulos (<sub-title>), categorias (<category>) e icones (<icon>),
-alinha os atributos tvg-id de Canais.m3u com <channel id="..."> no XMLTV e
-emite todos os <channel> antes de todos os <programme> (DTD XMLTV estrito).
+Fontes de canais brasileiros ao vivo (deduplicados por URL):
+1. Canais.m3u8.gz filtrado contra deadlist.json (preserva CANAIS: FILMES E SERIES,
+   que o build.py descarta de data/live/*.json).
+2. Categorias BR ao vivo em data/catalog.json + data/live/*.json (CanaisBR01..04,
+   MobTV-Extra e LAME | BRAZIL VIP ja processados pelo health-check).
+
+Exclui links mortos (deadlist.json), URLs VOD (/series/, /movie/, .mp4/.mkv/.avi),
+categorias estrangeiras, malhacao (episodios VOD), radios-fm e adultos (opcional via
+INCLUDE_ADULT=1).
+
+Alinha 100% dos canais casados com os feeds XMLTV abertos (epgshare01 BR1/BR2),
+preserva sinopses (<desc>), subtitulos (<sub-title>), categorias (<category>) e icones
+(<icon>), e emite todos os <channel> antes de todos os <programme> (DTD XMLTV estrito).
 
 Sem dependencias externas (apenas stdlib Python 3.12).
 """
@@ -13,6 +22,7 @@ from __future__ import annotations
 import calendar
 import gzip
 import io
+import json
 import os
 import re
 import sys
@@ -21,7 +31,7 @@ import time
 import unicodedata
 import urllib.request
 import xml.etree.ElementTree as ET
-from typing import Dict, Iterable, List, Optional, Sequence, Tuple
+from typing import Dict, List, Optional, Sequence, Set, Tuple
 
 FEEDS: List[str] = [
     "https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz",
@@ -29,6 +39,10 @@ FEEDS: List[str] = [
 ]
 
 GZ_M3U_PATH = os.environ.get("GZ_M3U_PATH", "Canais.m3u8.gz")
+DATA_DIR = os.environ.get("DATA_DIR", "data")
+DEADLIST_PATH = os.environ.get("DEADLIST_PATH", "deadlist.json")
+INCLUDE_ADULT = os.environ.get("INCLUDE_ADULT", "0") == "1"
+
 OUT_M3U_PATH = os.environ.get("OUT_M3U_PATH", "Canais.m3u")
 XML_PATH = os.environ.get("XML_PATH", "epg.xml")
 XML_GZ_PATH = os.environ.get("XML_GZ_PATH", "epg.xml.gz")
@@ -51,15 +65,18 @@ _CODEC_RE = re.compile(
 _NON_ALNUM_RE = re.compile(r"[^a-z0-9 ]")
 _SPACES_RE = re.compile(r"\s+")
 _XMLTV_TIME_RE = re.compile(r"^(\d{14})\s*([+-]\d{4})?$")
-_TVG_ID_RE = re.compile(r'tvg-id="[^"]*"')
 _TVG_NAME_RE = re.compile(r'tvg-name="([^"]*)"')
 _TVG_LOGO_RE = re.compile(r'tvg-logo="([^"]*)"')
-_EXTM3U_TVG_RE = re.compile(r'\s+(?:url-tvg|x-tvg-url)="[^"]*"')
-_EXTINF_HEAD_RE = re.compile(r'^(#EXTINF:[^,\s"]*)(\s*)(.*)$')
+_GROUP_TITLE_RE = re.compile(r'group-title="([^"]*)"')
+
+_BR_EXTRA_SLUGS = frozenset({"lame-brazil-vip", "a-fazenda-18", "ppv"})
+_VOD_EXTS = (".mp4", ".mkv", ".avi")
 
 # Aliases: chave normalizada da M3U -> chave(s) preferida(s) nos feeds BR1/BR2.
 ALIASES: Dict[str, Tuple[str, ...]] = {
     "a e": ("a and e",),
+    "baby": ("baby tv",),
+    "discovery": ("discovery channel", "discovery"),
     "life time": ("lifetime",),
     "nat geo": ("national geographic",),
     "nat geo wild": ("national geographic wild",),
@@ -148,6 +165,156 @@ def format_xmltv_time(epoch: int) -> str:
     return time.strftime("%Y%m%d%H%M%S +0000", time.gmtime(int(epoch)))
 
 
+def is_vod_url(url: str) -> bool:
+    """Identifica URLs de filmes/series (VOD) que nao sao TV ao vivo."""
+    ul = (url or "").strip().lower()
+    if "/series/" in ul or "/movie/" in ul:
+        return True
+    path_only = ul.split("?", 1)[0].split("#", 1)[0]
+    return path_only.endswith(_VOD_EXTS)
+
+
+def is_br_live_slug(slug: str, include_adult: bool = False) -> bool:
+    """Seleciona apenas categorias brasileiras de TV ao vivo em data/catalog.json."""
+    s = (slug or "").strip().lower()
+    if not s:
+        return False
+    if s.startswith("canais-") or s.startswith("abertos-"):
+        return True
+    if s in _BR_EXTRA_SLUGS:
+        return True
+    if include_adult and s == "z-canais-adultos":
+        return True
+    return False
+
+
+def load_deadlist(path: str) -> Set[str]:
+    """Carrega conjunto de URLs mortas de deadlist.json."""
+    if not path or not os.path.isfile(path):
+        return set()
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        raw = data.get("dead", []) if isinstance(data, dict) else []
+        return {str(u).strip() for u in raw if u}
+    except Exception:
+        return set()
+
+
+def _sanitize_attr(value: str) -> str:
+    return (value or "").replace("\r", " ").replace("\n", " ").replace('"', "'").strip()
+
+
+def _extract_extinf_fields(line: str) -> Dict[str, str]:
+    nm = _TVG_NAME_RE.search(line)
+    lm = _TVG_LOGO_RE.search(line)
+    gm = _GROUP_TITLE_RE.search(line)
+    name = nm.group(1).strip() if nm and nm.group(1).strip() else ""
+    if not name and "," in line:
+        name = line.rsplit(",", 1)[1].strip()
+    return {
+        "name": name,
+        "logo": lm.group(1).strip() if lm else "",
+        "group": gm.group(1).strip() if gm and gm.group(1).strip() else "CANAIS: GERAL",
+    }
+
+
+def _group_sort_key(ch: dict) -> Tuple[int, str, str, str]:
+    g = ch.get("group", "")
+    if g.startswith("CANAIS:"):
+        prio = 0
+    elif g.startswith("Abertos ·"):
+        prio = 1
+    else:
+        prio = 2
+    return (prio, g.lower(), ch.get("name", "").lower(), ch.get("url", ""))
+
+
+def collect_br_channels(
+    gz_m3u_path: str,
+    data_dir: str,
+    dead_urls: Set[str],
+    include_adult: bool = False,
+) -> Tuple[List[dict], Dict[str, int]]:
+    """Agrega canais ao vivo brasileiros vivos de Canais.m3u8.gz e data/live/*.json."""
+    seen_urls: Set[str] = set()
+    channels: List[dict] = []
+    from_m3u_gz = 0
+    from_data_live = 0
+    dead_skipped = 0
+
+    # Fonte 1: Canais.m3u8.gz (resgata CANAIS: FILMES E SERIES ✨ fora de data/live).
+    if gz_m3u_path and os.path.isfile(gz_m3u_path):
+        with gzip.open(gz_m3u_path, "rt", encoding="utf-8", errors="replace") as f:
+            cur: Optional[Dict[str, str]] = None
+            for raw_line in f:
+                line = raw_line.strip()
+                if line.startswith("#EXTINF"):
+                    cur = _extract_extinf_fields(line)
+                elif line.startswith(("http://", "https://")) and cur is not None:
+                    url = line
+                    name = cur["name"]
+                    if url in dead_urls:
+                        dead_skipped += 1
+                    elif name and not is_vod_url(url) and url not in seen_urls:
+                        seen_urls.add(url)
+                        channels.append({
+                            "name": name,
+                            "logo": cur["logo"],
+                            "group": cur["group"],
+                            "url": url,
+                        })
+                        from_m3u_gz += 1
+                    cur = None
+
+    # Fonte 2: data/catalog.json + data/live/<slug>.json (categorias BR ao vivo).
+    catalog_path = os.path.join(data_dir, "catalog.json") if data_dir else ""
+    if catalog_path and os.path.isfile(catalog_path):
+        with open(catalog_path, "r", encoding="utf-8") as f:
+            catalog = json.load(f)
+        for cat_entry in catalog.get("live", []):
+            slug = str(cat_entry.get("slug", "")).strip()
+            if not is_br_live_slug(slug, include_adult=include_adult):
+                continue
+            label = str(cat_entry.get("label", slug)).strip() or slug
+            live_file = os.path.join(data_dir, "live", f"{slug}.json")
+            if not os.path.isfile(live_file):
+                continue
+            try:
+                with open(live_file, "r", encoding="utf-8") as f:
+                    items = json.load(f)
+            except Exception:
+                continue
+            for it in items:
+                url = str(it.get("u") or "").strip()
+                name = str(it.get("t") or "").strip()
+                logo = str(it.get("l") or "").strip()
+                if not url or not name:
+                    continue
+                if url in dead_urls:
+                    dead_skipped += 1
+                    continue
+                if is_vod_url(url) or url in seen_urls:
+                    continue
+                seen_urls.add(url)
+                channels.append({
+                    "name": name,
+                    "logo": logo,
+                    "group": label,
+                    "url": url,
+                })
+                from_data_live += 1
+
+    channels.sort(key=_group_sort_key)
+    meta = {
+        "from_m3u_gz": from_m3u_gz,
+        "from_data_live": from_data_live,
+        "dead_skipped": dead_skipped,
+        "total_groups": len({c["group"] for c in channels}),
+    }
+    return channels, meta
+
+
 def _has_progs(epg_channels: Dict[str, dict], key: str) -> bool:
     entry = epg_channels.get(key)
     return bool(entry and entry.get("progs"))
@@ -163,7 +330,6 @@ def resolve_epg_key(norm_name: str, epg_channels: Dict[str, dict]) -> Optional[s
     if not norm_name:
         return None
 
-    # Prepara candidatos diretos, aliases e variantes com/sem 'tv'.
     candidates: List[str] = [norm_name]
     if norm_name in ALIASES:
         candidates.extend(ALIASES[norm_name])
@@ -306,7 +472,6 @@ def parse_xmltv_feed(
             progs_map[dedup_key] = prog
         kept += 1
 
-    # Atualiza listas ordenadas.
     for entry in store.values():
         entry["progs"] = sorted(entry["progs_map"].values(), key=lambda p: (p[0], p[1], p[2]))
 
@@ -320,37 +485,6 @@ def fetch_feed(url: str, timeout: int = 90) -> bytes:
     if url.endswith(".gz"):
         raw = gzip.decompress(raw)
     return raw
-
-
-def _rewrite_extm3u_header(lines: List[str], epg_raw_url: str) -> List[str]:
-    tag = f'url-tvg="{epg_raw_url}" x-tvg-url="{epg_raw_url}"'
-    if lines and lines[0].startswith("#EXTM3U"):
-        rest = _EXTM3U_TVG_RE.sub("", lines[0][len("#EXTM3U"):]).strip()
-        lines[0] = f"#EXTM3U {tag}" + (f" {rest}" if rest else "")
-    else:
-        lines.insert(0, f"#EXTM3U {tag}")
-    return lines
-
-
-def _set_tvg_id(line: str, cid: str) -> str:
-    if _TVG_ID_RE.search(line):
-        return _TVG_ID_RE.sub(lambda _: f'tvg-id="{cid}"', line, count=1)
-    m = _EXTINF_HEAD_RE.match(line)
-    if m:
-        head, ws, rest = m.group(1), m.group(2), m.group(3)
-        if ws:
-            return f'{head}{ws}tvg-id="{cid}" {rest}'
-        return f'{head} tvg-id="{cid}"{rest}'
-    return line
-
-
-def _extract_channel_name(line: str) -> str:
-    m = _TVG_NAME_RE.search(line)
-    if m and m.group(1).strip():
-        return m.group(1).strip()
-    if "," in line:
-        return line.rsplit(",", 1)[1].strip()
-    return ""
 
 
 def _atomic_write_bytes(path: str, data: bytes) -> None:
@@ -380,47 +514,50 @@ def _file_nonempty(path: str) -> bool:
 
 def build_outputs(
     epg_channels: Dict[str, dict],
-    m3u_text: str,
+    channels: Sequence[dict],
     xml_path: str = XML_PATH,
     xml_gz_path: str = XML_GZ_PATH,
     out_m3u_path: str = OUT_M3U_PATH,
     epg_raw_url: str = EPG_RAW_URL,
 ) -> Dict[str, int]:
-    """Alinha Canais.m3u com o EPG e grava epg.xml, epg.xml.gz e Canais.m3u atomicamente."""
-    lines = _rewrite_extm3u_header(m3u_text.splitlines(), epg_raw_url)
-
+    """Alinha lista de canais BR com o EPG e grava epg.xml, epg.xml.gz e Canais.m3u."""
+    out_lines: List[str] = [f'#EXTM3U url-tvg="{epg_raw_url}" x-tvg-url="{epg_raw_url}"']
     active: Dict[str, dict] = {}
     extinf_total = 0
     extinf_matched = 0
 
-    new_lines: List[str] = []
-    for line in lines:
-        if line.startswith("#EXTINF"):
-            extinf_total += 1
-            raw_name = _extract_channel_name(line)
-            epg_key = resolve_epg_key(norm(raw_name), epg_channels)
-            if epg_key:
-                cid = make_canonical_id(epg_key)
-                line = _set_tvg_id(line, cid)
-                extinf_matched += 1
-                info = active.setdefault(
-                    cid,
-                    {
-                        "epg_key": epg_key,
-                        "display_names": set(),
-                        "icon": epg_channels[epg_key].get("icon", ""),
-                    },
-                )
-                if raw_name:
-                    info["display_names"].add(raw_name)
-                if not info["icon"]:
-                    logo_m = _TVG_LOGO_RE.search(line)
-                    if logo_m and logo_m.group(1).strip():
-                        info["icon"] = logo_m.group(1).strip()
-            else:
-                # Limpa tvg-id antigo em canais sem EPG para evitar colisao falsa (ex.: SBT NEWS -> sbt.br).
-                line = _set_tvg_id(line, "")
-        new_lines.append(line)
+    for ch in channels:
+        raw_name = _sanitize_attr(ch.get("name", ""))
+        raw_logo = _sanitize_attr(ch.get("logo", ""))
+        raw_group = _sanitize_attr(ch.get("group", "CANAIS: GERAL")) or "CANAIS: GERAL"
+        url = (ch.get("url") or "").strip()
+        if not raw_name or not url:
+            continue
+
+        extinf_total += 1
+        epg_key = resolve_epg_key(norm(raw_name), epg_channels)
+        if epg_key:
+            cid = make_canonical_id(epg_key)
+            extinf_matched += 1
+            info = active.setdefault(
+                cid,
+                {
+                    "epg_key": epg_key,
+                    "display_names": set(),
+                    "icon": epg_channels[epg_key].get("icon", ""),
+                },
+            )
+            info["display_names"].add(raw_name)
+            if not info["icon"] and raw_logo:
+                info["icon"] = raw_logo
+        else:
+            cid = ""
+
+        out_lines.append(
+            f'#EXTINF:-1 tvg-id="{cid}" tvg-name="{raw_name}" '
+            f'tvg-logo="{raw_logo}" group-title="{raw_group}",{raw_name}'
+        )
+        out_lines.append(url)
 
     if not active:
         return {
@@ -431,6 +568,7 @@ def build_outputs(
             "extinf_matched": 0,
             "xml_bytes": 0,
             "gz_bytes": 0,
+            "m3u_bytes": 0,
         }
 
     # Constroi XMLTV estritamente valido: TODOS os <channel> antes de TODOS os <programme>.
@@ -489,10 +627,11 @@ def build_outputs(
     xml_buf = io.BytesIO()
     tree.write(xml_buf, encoding="utf-8", xml_declaration=True)
     xml_bytes = xml_buf.getvalue()
+    m3u_bytes = ("\n".join(out_lines) + "\n").encode("utf-8")
 
     _atomic_write_bytes(xml_path, xml_bytes)
     _atomic_write_xml_gz(xml_gz_path, xml_bytes)
-    _atomic_write_bytes(out_m3u_path, ("\n".join(new_lines) + "\n").encode("utf-8"))
+    _atomic_write_bytes(out_m3u_path, m3u_bytes)
 
     return {
         "channels": len(sorted_cids),
@@ -502,16 +641,32 @@ def build_outputs(
         "extinf_matched": extinf_matched,
         "xml_bytes": os.path.getsize(xml_path),
         "gz_bytes": os.path.getsize(xml_gz_path),
+        "m3u_bytes": os.path.getsize(out_m3u_path),
     }
 
 
 def main(feeds: Optional[Sequence[str]] = None) -> int:
-    if not os.path.exists(GZ_M3U_PATH):
-        print(f"ERRO: {GZ_M3U_PATH} nao encontrado.", file=sys.stderr, flush=True)
+    dead_urls = load_deadlist(DEADLIST_PATH)
+    channels, meta = collect_br_channels(
+        gz_m3u_path=GZ_M3U_PATH,
+        data_dir=DATA_DIR,
+        dead_urls=dead_urls,
+        include_adult=INCLUDE_ADULT,
+    )
+    if not channels:
+        print(
+            f"ERRO: nenhum canal BR encontrado em {GZ_M3U_PATH} ou {DATA_DIR}/live.",
+            file=sys.stderr,
+            flush=True,
+        )
         return 1
 
-    with gzip.open(GZ_M3U_PATH, "rt", encoding="utf-8", errors="replace") as f:
-        m3u_text = f.read()
+    print(
+        f"Canais BR vivos coletados: {len(channels)} ({meta['total_groups']} grupos) | "
+        f"Canais.m3u8.gz={meta['from_m3u_gz']} | data/live={meta['from_data_live']} | "
+        f"mortos ignorados={meta['dead_skipped']}",
+        flush=True,
+    )
 
     now = int(time.time())
     lo = now - WINDOW_BACK
@@ -531,7 +686,7 @@ def main(feeds: Optional[Sequence[str]] = None) -> int:
 
     stats = build_outputs(
         epg_channels=epg_channels,
-        m3u_text=m3u_text,
+        channels=channels,
         xml_path=XML_PATH,
         xml_gz_path=XML_GZ_PATH,
         out_m3u_path=OUT_M3U_PATH,
@@ -559,6 +714,7 @@ def main(feeds: Optional[Sequence[str]] = None) -> int:
         f"EPG XMLTV gerado: {stats['channels']} canais | "
         f"Canais.m3u alinhado: {stats['extinf_matched']}/{stats['extinf_total']} ({pct_m3u:.1f}%) | "
         f"programas: {stats['programmes']} ({pct_desc:.1f}% com sinopse) | "
+        f"{OUT_M3U_PATH}={stats['m3u_bytes'] // 1024} KB | "
         f"{XML_PATH}={stats['xml_bytes'] // 1024} KB | {XML_GZ_PATH}={stats['gz_bytes'] // 1024} KB",
         flush=True,
     )
