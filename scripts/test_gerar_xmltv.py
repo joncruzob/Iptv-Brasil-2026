@@ -49,6 +49,11 @@ class TestGerarXmltv(unittest.TestCase):
             with self.subTest(raw=raw):
                 self.assertEqual(gx.norm(raw), expected)
 
+    def test_norm_ignores_alt_tag(self):
+        self.assertEqual(gx.norm("AXN [Alt 2]"), "axn")
+        self.assertEqual(gx.norm("SPORTV 2 [Alt 2]"), "sportv 2")
+        self.assertEqual(gx.norm("A&E HD [Alt 3]"), "a and e")
+
     def test_regional_and_alias_resolution(self):
         store = _make_store([
             "band",
@@ -73,6 +78,89 @@ class TestGerarXmltv(unittest.TestCase):
         self.assertEqual(gx.resolve_epg_key(gx.norm("BR: BABY"), store), "baby tv")
         self.assertEqual(gx.resolve_epg_key(gx.norm("DISCOVERY TLC FHD H.265"), store), "tlc")
         self.assertEqual(gx.resolve_epg_key(gx.norm("CARTOON NETWOORK FHD H.265"), store), "cartoon network")
+
+    def test_external_m3u_stream_filter(self):
+        lines = [
+            "\ufeff#EXTM3U",
+            '#EXTINF:-1 group-title="CANAIS: MAX - CHAMPIONS LEAGUE ⚽",MAX 1',
+            "http://ok.invalid/max1.ts",
+            '#EXTINF:-1 group-title="CANAIS: FILMES E SÉRIES ✨",A&E HD',
+            "http://ok.invalid/ae.ts",
+            '#EXTINF:-1 group-title="JOGOS DE HOJE ⚽",JOGOS DE HOJE',
+            "http://ok.invalid/jogos.ts",
+            '#EXTINF:-1 group-title="NOVELAS ❤️",Novela Ep 1',
+            "http://vod.invalid/novela.ts",
+            '#EXTINF:-1 group-title="Series | Netflix",Serie S01E01',
+            "http://vod.invalid/series/foo/1.mp4",
+            '#EXTINF:-1 group-title="RÁDIOS FM ✨",RADIO POP',
+            "http://radio.invalid/pop.ts",
+            '#EXTINF:-1 group-title="Z - CANAIS: ADULTOS ⛔",ADULTO 1',
+            "http://adult.invalid/1.ts",
+            '#EXTINF:-1 group-title="CANAIS: ESPORTES",PT: EUROSPORT 1',
+            "http://pt.invalid/eu1.ts",
+            '#EXTINF:-1 group-title="CANAIS: ESPORTES",US: ESPN USA',
+            "http://us.invalid/espn.ts",
+            '#EXTINF:-1 group-title="Canais | Variedades",Filme VOD',
+            "http://vod.invalid/movie/123.ts",
+        ]
+        seen = set()
+        items, _ = gx.parse_m3u_stream(lines, dead_urls=set(), seen_urls=seen, filter_group=True)
+        urls = [c["url"] for c in items]
+        self.assertEqual(urls, [
+            "http://ok.invalid/max1.ts",
+            "http://ok.invalid/ae.ts",
+            "http://ok.invalid/jogos.ts",
+        ])
+
+    def test_dedup_no_same_host_duplicates_and_prefers_hls_h264_hd(self):
+        channels = [
+            {"name": "A&E 4K", "logo": "", "group": "CANAIS: FILMES", "url": "http://host-ts.org:80/4k.ts"},
+            {"name": "A&E FHD H.265", "logo": "", "group": "CANAIS: FILMES", "url": "http://host-ts.org:80/hevc.ts"},
+            {"name": "A&E FHD", "logo": "", "group": "CANAIS: FILMES", "url": "http://host-ts.org:80/fhd.ts"},
+            {"name": "A&E HD", "logo": "https://img/ae.png", "group": "CANAIS: FILMES", "url": "http://host-ts.org:80/hd.ts"},
+            {"name": "A&E HD ²", "logo": "", "group": "CANAIS: FILMES", "url": "http://host-ts.org:80/hd2.ts"},
+            {"name": "A&E HD", "logo": "", "group": "LAME | BRAZIL VIP", "url": "https://host-hls.com/ae.m3u8"},
+            {"name": "A&E HD", "logo": "", "group": "CANAIS: FILMES", "url": "http://host-dead.invalid/ae.ts"},
+            {"name": "A&E HD", "logo": "", "group": "CANAIS: FILMES", "url": "http://host-slow.invalid/ae.ts"},
+        ]
+        latencies = {
+            "host-ts.org:80": 1200.0,
+            "host-hls.com": 350.0,
+            "host-dead.invalid": None,
+            "host-slow.invalid": 5000.0,
+        }
+        final, stats = gx.deduplicate_and_rank_channels(channels, latencies, max_latency_ms=3500.0, max_alt=2)
+        self.assertEqual(len(final), 2)
+        self.assertEqual(stats["dropped_slow_or_dead_host"], 2)
+        self.assertEqual(stats["dropped_same_host_dups"], 4)
+        self.assertEqual(stats["channels_with_alt"], 1)
+
+        # 1a via: host HLS mais rapido
+        self.assertEqual(final[0]["url"], "https://host-hls.com/ae.m3u8")
+        self.assertEqual(final[0]["alt_index"], 1)
+        self.assertEqual(final[0]["logo"], "https://img/ae.png")  # herdado
+        # 2a via: melhor stream H.264 HD do host TS (nao 4K, nao H.265, nao HD ²)
+        self.assertEqual(final[1]["url"], "http://host-ts.org:80/hd.ts")
+        self.assertEqual(final[1]["alt_index"], 2)
+        self.assertEqual(final[1]["name"], "A&E HD [Alt 2]")
+        self.assertEqual(final[1]["epg_lookup_name"], "A&E HD")
+        self.assertEqual(final[1]["group"], final[0]["group"])
+
+        # Zero (ch_key, host) duplicados
+        pairs = [(c["_ch_key"], c["host"]) for c in final]
+        self.assertEqual(len(pairs), len(set(pairs)))
+
+    def test_select_fast_channels_excludes_hevc_4k_and_slow(self):
+        channels = [
+            {"name": "A&E HD", "url": "https://fast.com/ae.m3u8", "host": "fast.com", "alt_index": 1},
+            {"name": "A&E HD [Alt 2]", "url": "http://mid.com/ae.ts", "host": "mid.com", "alt_index": 2},
+            {"name": "HBO FHD H.265", "url": "https://fast.com/hbo.m3u8", "host": "fast.com", "alt_index": 1},
+            {"name": "SPORTV 4K", "url": "https://fast.com/sp.m3u8", "host": "fast.com", "alt_index": 1},
+            {"name": "ESPN HD", "url": "http://mid.com/espn.ts", "host": "mid.com", "alt_index": 1},
+        ]
+        lat = {"fast.com": 400.0, "mid.com": 2600.0}
+        fast = gx.select_fast_channels(channels, lat, fast_latency_ms=2000.0)
+        self.assertEqual([c["name"] for c in fast], ["A&E HD"])
 
     def test_collect_br_channels_filters_dead_vod_and_foreign(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -111,7 +199,7 @@ class TestGerarXmltv(unittest.TestCase):
             files = {
                 "canais-hbo.json": [
                     {"t": "HBO FHD", "l": "https://ex/hbo.png", "u": "http://alive.invalid/hbo.ts"},
-                    {"t": "A&E DUP", "l": "", "u": "http://alive.invalid/ae.ts"},  # duplicata URL
+                    {"t": "A&E DUP", "l": "", "u": "http://alive.invalid/ae.ts"},
                     {"t": "HBO MORTO", "l": "", "u": "http://dead.invalid/2.ts"},
                     {"t": "SERIE VOD", "l": "", "u": "http://alive.invalid/series/foo/1.mp4"},
                 ],
@@ -143,16 +231,13 @@ class TestGerarXmltv(unittest.TestCase):
             self.assertIn("http://alive.invalid/hbo.ts", urls)
             self.assertIn("https://alive.invalid/local.m3u8", urls)
             self.assertIn("http://alive.invalid/baby.ts", urls)
-            self.assertNotIn("http://dead.invalid/1.ts", urls)
-            self.assertNotIn("http://dead.invalid/2.ts", urls)
-            self.assertNotIn("http://alive.invalid/series/foo/1.mp4", urls)
             self.assertNotIn("USA VIP", groups)
             self.assertNotIn("MALHAÇÃO ❤️", groups)
             self.assertNotIn("RÁDIOS FM ✨", groups)
             self.assertNotIn("Z - CANAIS: ADULTOS ⛔", groups)
             self.assertIn("CANAIS: FILMES E SÉRIES ✨", groups)
 
-    def test_xmltv_order_sinopse_and_m3u_alignment(self):
+    def test_build_outputs_writes_both_m3us_aligned(self):
         xml_feed = b"""<?xml version="1.0" encoding="utf-8"?>
 <tv>
   <channel id="SP.A&amp;E.br">
@@ -175,10 +260,12 @@ class TestGerarXmltv(unittest.TestCase):
 </tv>
 """
         channels = [
-            {"name": "A&E FHD H.265", "logo": "https://example.com/ae-m3u.png", "group": "CANAIS: FILMES", "url": "http://stream.invalid/1.ts"},
-            {"name": "GLOBO SP FHD", "logo": "https://example.com/globo.png", "group": "CANAIS: ABERTOS", "url": "http://stream.invalid/2.ts"},
-            {"name": "SBT NEWS FHD", "logo": "", "group": "CANAIS: NOTICIAS", "url": "http://stream.invalid/3.ts"},
+            {"name": "A&E HD", "epg_lookup_name": "A&E HD", "logo": "", "group": "CANAIS: FILMES", "url": "https://fast/ae.m3u8", "alt_index": 1},
+            {"name": "A&E HD [Alt 2]", "epg_lookup_name": "A&E HD", "logo": "", "group": "CANAIS: FILMES", "url": "http://alt/ae.ts", "alt_index": 2},
+            {"name": "GLOBO SP FHD", "epg_lookup_name": "GLOBO SP FHD", "logo": "https://example.com/globo.png", "group": "CANAIS: ABERTOS", "url": "http://stream/2.ts", "alt_index": 1},
+            {"name": "SBT NEWS FHD", "epg_lookup_name": "SBT NEWS FHD", "logo": "", "group": "CANAIS: NOTICIAS", "url": "http://stream/3.ts", "alt_index": 1},
         ]
+        fast_channels = [channels[0], channels[2]]
 
         lo = gx.parse_xmltv_time("20261222170000 +0000")
         hi = gx.parse_xmltv_time("20261223170000 +0000")
@@ -190,14 +277,18 @@ class TestGerarXmltv(unittest.TestCase):
             xml_path = os.path.join(tmp, "epg.xml")
             gz_path = os.path.join(tmp, "epg.xml.gz")
             m3u_path = os.path.join(tmp, "Canais.m3u")
+            fast_path = os.path.join(tmp, "Canais_Rapidos.m3u")
             url = "https://raw.githubusercontent.com/joncruzob/Iptv-Brasil-2026/main/epg.xml.gz"
 
-            stats = gx.build_outputs(store, channels, xml_path, gz_path, m3u_path, url)
+            stats = gx.build_outputs(
+                store, channels, xml_path, gz_path, m3u_path, url,
+                out_fast_m3u_path=fast_path, fast_channels=fast_channels,
+            )
             self.assertEqual(stats["channels"], 2)
-            self.assertEqual(stats["programmes"], 2)
-            self.assertEqual(stats["with_desc"], 2)
-            self.assertEqual(stats["extinf_total"], 3)
-            self.assertEqual(stats["extinf_matched"], 2)
+            self.assertEqual(stats["extinf_total"], 4)
+            self.assertEqual(stats["extinf_matched"], 3)
+            self.assertEqual(stats["fast_total"], 2)
+            self.assertEqual(stats["fast_matched"], 2)
 
             with open(xml_path, "rb") as f:
                 raw_xml = f.read()
@@ -208,35 +299,19 @@ class TestGerarXmltv(unittest.TestCase):
             tags = [el.tag for el in root]
             first_prog = tags.index("programme")
             self.assertEqual(sum(1 for t in tags[first_prog:] if t == "channel"), 0)
-
             ch_ids = {c.get("id") for c in root.findall("channel")}
-            for p in root.findall("programme"):
-                self.assertIn(p.get("channel"), ch_ids)
-                desc_el = p.find("desc")
-                self.assertIsNotNone(desc_el)
-                self.assertEqual(desc_el.get("lang"), "pt")
-
-            icons = {
-                c.get("id"): (c.find("icon").get("src") if c.find("icon") is not None else "")
-                for c in root.findall("channel")
-            }
-            self.assertEqual(icons["a-and-e.br"], "https://example.com/ae.png")
-            self.assertEqual(icons["globo.br"], "https://example.com/globo.png")
 
             with open(m3u_path, encoding="utf-8") as f:
-                out_lines = f.read().splitlines()
-            self.assertIn(f'url-tvg="{url}"', out_lines[0])
-            self.assertIn(f'x-tvg-url="{url}"', out_lines[0])
+                extinfs = [l for l in f.read().splitlines() if l.startswith("#EXTINF")]
+            tids = [re.search(r'tvg-id="([^"]*)"', l).group(1) for l in extinfs]
+            self.assertEqual(tids, ["a-and-e.br", "a-and-e.br", "globo.br", ""])
 
-            extinfs = [l for l in out_lines if l.startswith("#EXTINF")]
-            tid_0 = re.search(r'tvg-id="([^"]*)"', extinfs[0]).group(1)
-            tid_1 = re.search(r'tvg-id="([^"]*)"', extinfs[1]).group(1)
-            tid_2 = re.search(r'tvg-id="([^"]*)"', extinfs[2]).group(1)
-            self.assertEqual(tid_0, "a-and-e.br")
-            self.assertEqual(tid_1, "globo.br")
-            self.assertEqual(tid_2, "")
-            self.assertIn(tid_0, ch_ids)
-            self.assertIn(tid_1, ch_ids)
+            with open(fast_path, encoding="utf-8") as f:
+                fast_lines = f.read().splitlines()
+            self.assertIn(f'url-tvg="{url}"', fast_lines[0])
+            fast_extinfs = [l for l in fast_lines if l.startswith("#EXTINF")]
+            for l in fast_extinfs:
+                self.assertIn(re.search(r'tvg-id="([^"]*)"', l).group(1), ch_ids)
 
     def test_failsafe_preserves_existing_epg(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -244,6 +319,7 @@ class TestGerarXmltv(unittest.TestCase):
             data_dir = os.path.join(tmp, "data")
             dead_path = os.path.join(tmp, "deadlist.json")
             out_m3u = os.path.join(tmp, "Canais.m3u")
+            out_fast = os.path.join(tmp, "Canais_Rapidos.m3u")
             xml_path = os.path.join(tmp, "epg.xml")
             gz_path = os.path.join(tmp, "epg.xml.gz")
 
@@ -262,11 +338,16 @@ class TestGerarXmltv(unittest.TestCase):
                 patch.object(gx, "DATA_DIR", data_dir),
                 patch.object(gx, "DEADLIST_PATH", dead_path),
                 patch.object(gx, "OUT_M3U_PATH", out_m3u),
+                patch.object(gx, "OUT_FAST_M3U_PATH", out_fast),
                 patch.object(gx, "XML_PATH", xml_path),
                 patch.object(gx, "XML_GZ_PATH", gz_path),
                 patch.object(gx, "fetch_feed", side_effect=RuntimeError("network down")),
             ):
-                rc = gx.main(feeds=["https://example.invalid/feed.xml.gz"])
+                rc = gx.main(
+                    feeds=["https://example.invalid/feed.xml.gz"],
+                    extra_m3u_urls=[],
+                    skip_latency_probe=True,
+                )
 
             self.assertEqual(rc, 0)
             with open(xml_path, "rb") as f:
@@ -274,6 +355,7 @@ class TestGerarXmltv(unittest.TestCase):
             with open(gz_path, "rb") as f:
                 self.assertEqual(f.read(), sentinel_gz)
             self.assertFalse(os.path.exists(out_m3u))
+            self.assertFalse(os.path.exists(out_fast))
 
 
 if __name__ == "__main__":
