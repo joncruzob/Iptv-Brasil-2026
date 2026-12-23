@@ -7,13 +7,12 @@
   </channel>
   <channel id="amc.br">
     <display-name lang="pt">AMC HD</display-name>
-    <display-name lang="pt">BR: AMC</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/amc.png" />
+    <icon src="http://4.bp.blogspot.com/-BmCyUz8X3A0/XmQWD7ze5gI/AAAAAAAACSA/_d2wlKKsAHYzfU44Qc98JkHlJtpB724-gCK4BGAYYCw/s400/AMC.png" />
   </channel>
   <channel id="animal-planet.br">
     <display-name lang="pt">Animal Planet</display-name>
-    <display-name lang="pt">BR: ANIMAL PLANET</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/animalplanet.png" />
+    <display-name lang="pt">ANIMAL PLANET HD</display-name>
+    <icon src="http://topxz.live/logos/Documentarios/ANIMAL_PLANET.png" />
   </channel>
   <channel id="arte-1.br">
     <display-name lang="pt">Arte 1 HD</display-name>
@@ -21,13 +20,8 @@
   </channel>
   <channel id="axn.br">
     <display-name lang="pt">AXN HD ³</display-name>
-    <display-name lang="pt">BR: AXN</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/axn.png" />
-  </channel>
-  <channel id="baby-tv.br">
-    <display-name lang="pt">Baby Tv</display-name>
-    <display-name lang="pt">BR: BABY</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/babytv.png" />
+    <display-name lang="pt">AXN HD</display-name>
+    <icon src="http://2.bp.blogspot.com/-nBtQ5UkiBI4/XmQcIAhLVYI/AAAAAAAACSk/posGzR9eqD4zllrPY3vGIk6wsFYBJtlRQCK4BGAYYCw/s400/AXN.png" />
   </channel>
   <channel id="band-news.br">
     <display-name lang="pt">Band News</display-name>
@@ -46,7 +40,6 @@
     <display-name lang="pt">BAND RJ</display-name>
     <display-name lang="pt">BAND RS HD</display-name>
     <display-name lang="pt">BAND SP HD</display-name>
-    <display-name lang="pt">BR: BAND SPORT</display-name>
     <icon src="http://1.bp.blogspot.com/-7wD5BCJxD9Y/Xk70MQFgPEI/AAAAAAAACDQ/BpR4PcQ1ou48cOLmC77yc1mz9xkZ0zssgCLcBGAsYHQ/s1600/band_2.png" />
   </channel>
   <channel id="bis.br">
@@ -73,17 +66,18 @@
   </channel>
   <channel id="cinemax.br">
     <display-name lang="pt">Cinemax</display-name>
-    <display-name lang="pt">BR: CINEMAX</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/cinemax.png" />
+    <display-name lang="pt">CINEMAX HD</display-name>
+    <icon src="http://2.bp.blogspot.com/-Pv-Nhnad2FE/XmQd6C0TObI/AAAAAAAACS8/bIFwGCAlgyQPppDIppaHqzF4js5Z4F4aQCK4BGAYYCw/s400/CINEMAX.png" />
   </channel>
   <channel id="cnn-brasil.br">
     <display-name lang="pt">CNN Brasil HD</display-name>
+    <display-name lang="pt">CNN BRASIL HD ²</display-name>
     <icon src="http://acstatic.co/logos/canais/cnn.png" />
   </channel>
   <channel id="combate.br">
     <display-name lang="pt">Combate HD</display-name>
-    <display-name lang="pt">BR: COMBATE</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/combate.png" />
+    <display-name lang="pt">COMBATE HD ¹</display-name>
+    <icon src="http://1.bp.blogspot.com/-ya115tslPUU/Xk70OyJbtYI/AAAAAAAACDs/dp5hFTRJ54cf0cv0c855d-MKSr5ov_-xgCLcBGAsYHQ/s1600/combate.png" />
   </channel>
   <channel id="discovery-channel.br">
     <display-name lang="pt">Discovery Channel</display-name>
@@ -97,8 +91,8 @@
   </channel>
   <channel id="discovery-kids.br">
     <display-name lang="pt">Discovery Kids</display-name>
-    <display-name lang="pt">BR: DISCOVERY KIDS</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/discoverykids.png" />
+    <display-name lang="pt">DISCOVERY KIDS HD</display-name>
+    <icon src="http://1.bp.blogspot.com/-2AIyN1vVYJ4/Xk70P2tZPSI/AAAAAAAACD4/dB9uQ47TzcAMEu4qJU-lYcaBoscJWYKhgCLcBGAsYHQ/s1600/discoverykids.png" />
   </channel>
   <channel id="discovery-science.br">
     <display-name lang="pt">Discovery Science</display-name>
@@ -112,26 +106,21 @@
   </channel>
   <channel id="discovery-turbo.br">
     <display-name lang="pt">Discovery Turbo HD ³</display-name>
-    <display-name lang="pt">BR: DISCOVERY TURBO</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/discoveryturbo.png" />
+    <display-name lang="pt">DISCOVERY TURBO HD</display-name>
+    <icon src="http://1.bp.blogspot.com/--Gnd1cKRE40/Xk70Rq5scQI/AAAAAAAACEI/zJ6OQb7ctNUtUrNztpfVTBOevy9BVW6fwCLcBGAsYHQ/s1600/discoveryturbo.png" />
   </channel>
   <channel id="discovery-world.br">
     <display-name lang="pt">Discovery world HD ³</display-name>
-    <display-name lang="pt">BR: DISCOVERY WORLD</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/discoveryworld.png" />
+    <display-name lang="pt">DISCOVERY WORLD HD</display-name>
+    <icon src="http://1.bp.blogspot.com/-nb1EQ-vyLXg/Xk70RwCpZSI/AAAAAAAACEM/6W2YKWTTrLEyrgWbh52Q7ixjjsGSlWnhgCLcBGAsYHQ/s1600/discoveryworld.png" />
   </channel>
   <channel id="e.br">
     <display-name lang="pt">E! HD</display-name>
-    <display-name lang="pt">BR: E!</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/e.png" />
-  </channel>
-  <channel id="espn-2.br">
-    <display-name lang="pt">ESPN 2</display-name>
-    <display-name lang="pt">ESPN 2 FHD H.265</display-name>
-    <icon src="https://www.clarotvmais.com.br/img/channels/espn_2.png" />
+    <icon src="http://3.bp.blogspot.com/-p11362iIZW8/XmP736_KsGI/AAAAAAAACPk/ViHbgXo2BDkd_p85Qs4rWKx-nUei_z5tQCK4BGAYYCw/s400/E.png" />
   </channel>
   <channel id="espn-3.br">
     <display-name lang="pt">ESPN 3 HD</display-name>
+    <display-name lang="pt">ESPN 3 4K</display-name>
     <icon src="https://www.clarotvmais.com.br/img/channels/espn_3.png" />
   </channel>
   <channel id="espn-4.br">
@@ -146,28 +135,18 @@
   </channel>
   <channel id="espn-6.br">
     <display-name lang="pt">ESPN 6</display-name>
-    <display-name lang="pt">ESPN 6 HD</display-name>
+    <display-name lang="pt">ESPN 6 FHD H.265</display-name>
     <icon src="https://www.clarotvmais.com.br/img/channels/espn_6.png" />
   </channel>
   <channel id="espn.br">
     <display-name lang="pt">ESPN</display-name>
-    <display-name lang="pt">ESPN HD ¹</display-name>
+    <display-name lang="pt">ESPN FHD</display-name>
     <icon src="https://www.clarotvmais.com.br/img/channels/espn.png" />
   </channel>
   <channel id="fish-tv.br">
     <display-name lang="pt">FISH TV HD</display-name>
     <display-name lang="pt">FISH TV FHD</display-name>
     <icon src="http://2.bp.blogspot.com/-WkDVS4pbZUI/XmBBcYkuGyI/AAAAAAAACMY/vQW_GWMw5sMLFhcqeHvGXlge8RqdwVMHwCK4BGAYYCw/s400/FISH%2BTV.png" />
-  </channel>
-  <channel id="food-network.br">
-    <display-name lang="pt">FOOD NETWORK HD</display-name>
-    <display-name lang="pt">BR: FOOD NETWORK</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/foodnetwork.png" />
-  </channel>
-  <channel id="fx.br">
-    <display-name lang="pt">FX HD ³</display-name>
-    <display-name lang="pt">BR: FX</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/fx.png" />
   </channel>
   <channel id="globo-news.br">
     <display-name lang="pt">Globo News</display-name>
@@ -301,8 +280,8 @@
   </channel>
   <channel id="gloob.br">
     <display-name lang="pt">Gloob HD ³</display-name>
-    <display-name lang="pt">BR: GLOOB</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/gloob.png" />
+    <display-name lang="pt">GLOOB HD</display-name>
+    <icon src="http://1.bp.blogspot.com/-_Sup4b2u1Fw/Xk70XYrRbSI/AAAAAAAACFM/dltfrlbQAWw-oxFUijzgnnskPf-06OVJACLcBGAsYHQ/s1600/gloob.png" />
   </channel>
   <channel id="gloobinho.br">
     <display-name lang="pt">Gloobinho HD</display-name>
@@ -315,8 +294,8 @@
   </channel>
   <channel id="hbo-2.br">
     <display-name lang="pt">HBO 2</display-name>
-    <display-name lang="pt">BR: HBO 2</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/hbo2.png" />
+    <display-name lang="pt">HBO 2 HD</display-name>
+    <icon src="http://1.bp.blogspot.com/-lDifYsJ1bkU/Xk70YgIlO9I/AAAAAAAACFY/H1zNEDSJMCwy4RC_c_8ol0eGstwkb4R7gCLcBGAsYHQ/s1600/hbo2.png" />
   </channel>
   <channel id="hbo-family.br">
     <display-name lang="pt">HBO Family</display-name>
@@ -339,8 +318,8 @@
   </channel>
   <channel id="hbo-signature.br">
     <display-name lang="pt">HBO Signature</display-name>
-    <display-name lang="pt">BR: HBO SIGNATURE</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/hbosignature.png" />
+    <display-name lang="pt">HBO SIGNATURE HD</display-name>
+    <icon src="http://3.bp.blogspot.com/-PPCtBFK9aH8/Xk8zIlyv2MI/AAAAAAAACJ4/POMyrI-OG9whF3UoiOEqS431LuwZmSVGQCK4BGAYYCw/s400/HBO%2BSIGNATURE.png" />
   </channel>
   <channel id="hbo-xtreme.br">
     <display-name lang="pt">HBO Xtreme</display-name>
@@ -362,11 +341,6 @@
     <display-name lang="pt">HISTORY 2 FHD</display-name>
     <icon src="https://www.clarotvmais.com.br/img/channels/history_2.png" />
   </channel>
-  <channel id="history-channel.br">
-    <display-name lang="pt">History Channel</display-name>
-    <display-name lang="pt">BR: HISTORY CHANNEL</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/historychannel.png" />
-  </channel>
   <channel id="history.br">
     <display-name lang="pt">History Hd</display-name>
     <icon src="http://topxz.live/logos/Documentarios/HISTORY.png" />
@@ -384,7 +358,6 @@
   </channel>
   <channel id="lifetime.br">
     <display-name lang="pt">Lifetime</display-name>
-    <display-name lang="pt">BR: LIFE TIME</display-name>
     <display-name lang="pt">LIFETIME HD</display-name>
     <icon src="http://1.bp.blogspot.com/-wgZfmWOMWuY/XmQAYXiZ9JI/AAAAAAAACQU/Lb4tELo4R5Iv65QlzWta3f6sBcq4eg7GwCK4BGAYYCw/s400/LIFETIME.png" />
   </channel>
@@ -399,14 +372,8 @@
   </channel>
   <channel id="multishow.br">
     <display-name lang="pt">Multishow HD ³</display-name>
-    <display-name lang="pt">BR: MULTI SHOW</display-name>
     <display-name lang="pt">MULTISHOW HD</display-name>
     <icon src="http://2.bp.blogspot.com/-YLvYyrLM0Tc/XmQENo4hcuI/AAAAAAAACQs/jKWMWXYMuvIhu7iXvLJCm-9BEONKMcqxwCK4BGAYYCw/s400/MULTICHO.png" />
-  </channel>
-  <channel id="national-geographic.br">
-    <display-name lang="pt">National Geographic HD ³</display-name>
-    <display-name lang="pt">BR: NAT GEO</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/natgeo.png" />
   </channel>
   <channel id="off.br">
     <display-name lang="pt">Off</display-name>
@@ -420,18 +387,18 @@
   </channel>
   <channel id="premiere-3.br">
     <display-name lang="pt">PREMIERE HD 3 ³</display-name>
-    <display-name lang="pt">BR: PREMIERE 3</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/premiere3.png" />
+    <display-name lang="pt">PREMIERE 3 HD</display-name>
+    <icon src="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" />
   </channel>
   <channel id="premiere-4.br">
     <display-name lang="pt">PREMIERE HD 4 ³</display-name>
-    <display-name lang="pt">BR: PREMIERE 4</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/premiere4.png" />
+    <display-name lang="pt">PREMIERE 4 FHD</display-name>
+    <icon src="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" />
   </channel>
   <channel id="premiere-5.br">
     <display-name lang="pt">Premiere 5</display-name>
-    <display-name lang="pt">BR: PREMIERE 5</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/premiere5.png" />
+    <display-name lang="pt">PREMIERE 5 HD</display-name>
+    <icon src="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" />
   </channel>
   <channel id="premiere-6.br">
     <display-name lang="pt">Premiere 6</display-name>
@@ -445,23 +412,23 @@
   </channel>
   <channel id="premiere-clubes.br">
     <display-name lang="pt">Premiere Clubes</display-name>
-    <display-name lang="pt">BR: PREMIERE CLUBES</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/premiereclubes.png" />
+    <display-name lang="pt">PREMIERE CLUBES HD</display-name>
+    <icon src="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" />
   </channel>
   <channel id="record-news.br">
     <display-name lang="pt">Record News</display-name>
-    <display-name lang="pt">BR: RECORD NEWS</display-name>
+    <display-name lang="pt">RECORD NEWS HD ¹</display-name>
     <icon src="https://www.clarotvmais.com.br/img/channels/record_news.png" />
   </channel>
   <channel id="record.br">
     <display-name lang="pt">Record HD</display-name>
-    <display-name lang="pt">BR: Record RJ</display-name>
     <display-name lang="pt">RECORD BAHIA HD</display-name>
     <display-name lang="pt">RECORD BELEM</display-name>
     <display-name lang="pt">RECORD BRASILIA HD</display-name>
     <display-name lang="pt">RECORD GOIAS HD</display-name>
     <display-name lang="pt">RECORD HD ¹</display-name>
     <display-name lang="pt">RECORD MINAS HD</display-name>
+    <display-name lang="pt">RECORD RJ HD</display-name>
     <display-name lang="pt">RECORD RS HD</display-name>
     <display-name lang="pt">RECORD SANTA CATARINA HD</display-name>
     <display-name lang="pt">RECORD SP HD ¹</display-name>
@@ -475,7 +442,6 @@
   </channel>
   <channel id="rede-tv.br">
     <display-name lang="pt">Rede TV</display-name>
-    <display-name lang="pt">BR: REDE TV</display-name>
     <display-name lang="pt">REDETV HD</display-name>
     <icon src="http://1.bp.blogspot.com/-HUc16HfletI/Xk70fFB40uI/AAAAAAAACGg/dBpqILiwhXEA3Fc8oQo36AIbTkKmkJZewCLcBGAsYHQ/s1600/redetv.png" />
   </channel>
@@ -508,8 +474,8 @@
   </channel>
   <channel id="space.br">
     <display-name lang="pt">Space HD ³</display-name>
-    <display-name lang="pt">BR: SPACE</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/space.png" />
+    <display-name lang="pt">SPACE HD</display-name>
+    <icon src="http://1.bp.blogspot.com/-YBl9_nxYYEg/Xk70g8w-e4I/AAAAAAAACGw/Dka4nvxveQomHzF23ECe1TTjbLrHmV7HQCLcBGAsYHQ/s1600/space.png" />
   </channel>
   <channel id="sportv-2.br">
     <display-name lang="pt">SporTV 2</display-name>
@@ -518,8 +484,8 @@
   </channel>
   <channel id="sportv-3.br">
     <display-name lang="pt">SporTV 3 HD ³</display-name>
-    <display-name lang="pt">BR: SPORTV 3</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/sportv3.png" />
+    <display-name lang="pt">SPORTV 3 HD ¹</display-name>
+    <icon src="http://3.bp.blogspot.com/-FUk3-ex0kBg/XmULJDTD3FI/AAAAAAAACVM/mr2-8Jagpj8GeudN3N0mAALQyyI3layTQCK4BGAYYCw/s400/SPORT%2B3.png" />
   </channel>
   <channel id="sportv.br">
     <display-name lang="pt">SporTV HD ³</display-name>
@@ -528,18 +494,8 @@
   </channel>
   <channel id="studio-universal.br">
     <display-name lang="pt">Studio Universal</display-name>
-    <display-name lang="pt">BR: STUDIO UNIVERSAL</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/studiouniversal.png" />
-  </channel>
-  <channel id="syfy.br">
-    <display-name lang="pt">Syfy HD</display-name>
-    <display-name lang="pt">BR: SYFY</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/syfy.png" />
-  </channel>
-  <channel id="tbs.br">
-    <display-name lang="pt">TBS</display-name>
-    <display-name lang="pt">BR: TBS</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/tbs.png" />
+    <display-name lang="pt">STUDIO UNIVERSAL HD</display-name>
+    <icon src="http://1.bp.blogspot.com/-HwBnoP0mT_M/XmQbJQxtOmI/AAAAAAAACSY/iYDILTxas0AX_cw4uES3H3Pqb9S7aIGPgCK4BGAYYCw/s400/STUDIO.png" />
   </channel>
   <channel id="tcm.br">
     <display-name lang="pt">TCM</display-name>
@@ -548,19 +504,16 @@
   </channel>
   <channel id="telecine-action.br">
     <display-name lang="pt">Telecine Action HD ³</display-name>
-    <display-name lang="pt">BR: TELE CINE ACTION</display-name>
     <display-name lang="pt">TELECINE ACTION HD</display-name>
     <icon src="http://1.bp.blogspot.com/-pIwQ4jpCaSA/Xk70h2WvMuI/AAAAAAAACG8/H7IRhohaMuIRdiA7vvJOAP8WhylZVCw8ACLcBGAsYHQ/s1600/tcaction.png" />
   </channel>
   <channel id="telecine-cult.br">
     <display-name lang="pt">Telecine Cult</display-name>
-    <display-name lang="pt">BR: TELE CINE CULT</display-name>
     <display-name lang="pt">TELECINE CULT HD</display-name>
     <icon src="http://1.bp.blogspot.com/-go0Q-i5-gEw/Xk70ifHdr9I/AAAAAAAACHA/PL_wMnAt6vsZQE9RyxKOag5sPDO2MxDugCLcBGAsYHQ/s1600/tccult.png" />
   </channel>
   <channel id="telecine-fun.br">
     <display-name lang="pt">Telecine Fun HD ³</display-name>
-    <display-name lang="pt">BR: TELE CINE FUN</display-name>
     <display-name lang="pt">TELECINE FUN HD</display-name>
     <icon src="http://2.bp.blogspot.com/-U4WH_IfwjL0/Xk81J1ihAbI/AAAAAAAACKE/zz1a5trjqeEu6PQbXNbrpKDe2ZXf7qWSgCK4BGAYYCw/s400/TELECINE%2BFUN.png" />
   </channel>
@@ -581,8 +534,8 @@
   </channel>
   <channel id="tlc.br">
     <display-name lang="pt">TLC HD ³</display-name>
-    <display-name lang="pt">BR: DISCOVERY TLC</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/discoverytlc.png" />
+    <display-name lang="pt">DISCOVERY TLC HD</display-name>
+    <icon src="http://2.bp.blogspot.com/-kIUVI9_YPPE/XmP60ycdyPI/AAAAAAAACPY/r6d1IMJFvDQsE-Il4Cic1BnuJN47QvI0ACK4BGAYYCw/s400/TLC.png" />
   </channel>
   <channel id="tnt-novelas.br">
     <display-name lang="pt">Tnt novelas HD</display-name>
@@ -590,8 +543,7 @@
   </channel>
   <channel id="tnt-series.br">
     <display-name lang="pt">TNT SÉRIES HD</display-name>
-    <display-name lang="pt">BR: TNT SERIES</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/tntseries.png" />
+    <icon src="http://2.bp.blogspot.com/-y7VHTV5DRjI/XmQJE5dYI6I/AAAAAAAACRc/Elj48OGVvq0c0xzuK0Ksgct432_EKU1xgCK4BGAYYCw/s400/TNT%2BSERIES.png" />
   </channel>
   <channel id="tnt.br">
     <display-name lang="pt">TNT HD ³</display-name>
@@ -600,8 +552,8 @@
   </channel>
   <channel id="tooncast.br">
     <display-name lang="pt">Tooncast</display-name>
-    <display-name lang="pt">BR: TOONCAST</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/tooncast.png" />
+    <display-name lang="pt">TOONCAST HD</display-name>
+    <icon src="http://1.bp.blogspot.com/-X81PcYk1Bh4/Xk70kb6xZLI/AAAAAAAACHU/qwKEZ7lIBq0D1CVFISjLunD5_BSKoui1gCLcBGAsYHQ/s1600/tooncast.png" />
   </channel>
   <channel id="tv-aparecida-aberta.br">
     <display-name lang="pt">TV Aparecida (aberta)</display-name>
@@ -610,8 +562,8 @@
   </channel>
   <channel id="tv-brasil.br">
     <display-name lang="pt">TV Brasil</display-name>
-    <display-name lang="pt">BR: TV BRASIL</display-name>
-    <icon src="https://docdog.top/logo/countries/brazil/canalbrasil.png" />
+    <display-name lang="pt">TV BRASIL FHD</display-name>
+    <icon src="http://4.bp.blogspot.com/-b8D2NrA1s2c/XuaMBfQ2_DI/AAAAAAAAGTo/0RWS41wGtLUS_PQON9oJkv55C7h5SEHtwCK4BGAYYCw/s1600/TV%2BBRASIL.png" />
   </channel>
   <channel id="tv-camara.br">
     <display-name lang="pt">TV Câmara</display-name>
@@ -664,10 +616,6 @@
     <display-name lang="pt">ZooMoo HD</display-name>
     <icon src="http://3.bp.blogspot.com/-j5uz1zttHEo/XmUi8BK3sYI/AAAAAAAACXE/-90cQil00OUb0mhWc1mp3PjBzcunSnsdwCK4BGAYYCw/s400/zoomoo.png" />
   </channel>
-  <programme start="20261222220500 +0000" stop="20261222222000 +0000" channel="a-and-e.br">
-    <title lang="pt">Rota: A Polícia de Elite</title>
-    <category lang="pt">Séries</category>
-  </programme>
   <programme start="20261222222000 +0000" stop="20261222231500 +0000" channel="a-and-e.br">
     <title lang="pt">Operação Policial</title>
     <category lang="pt">Séries</category>
@@ -2071,75 +2019,9 @@
     <title lang="pt">C.S.I. Miami</title>
     <category lang="pt">Séries</category>
   </programme>
-  <programme start="20261222190000 +0000" stop="20261222230000 +0000" channel="baby-tv.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261222230000 +0000" stop="20261223030000 +0000" channel="baby-tv.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223030000 +0000" stop="20261223070000 +0000" channel="baby-tv.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223070000 +0000" stop="20261223110000 +0000" channel="baby-tv.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223110000 +0000" stop="20261223150000 +0000" channel="baby-tv.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223150000 +0000" stop="20261223190000 +0000" channel="baby-tv.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223190000 +0000" stop="20261223230000 +0000" channel="baby-tv.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223230000 +0000" stop="20261224030000 +0000" channel="baby-tv.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224030000 +0000" stop="20261224070000 +0000" channel="baby-tv.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224070000 +0000" stop="20261224110000 +0000" channel="baby-tv.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224110000 +0000" stop="20261224150000 +0000" channel="baby-tv.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224150000 +0000" stop="20261224190000 +0000" channel="baby-tv.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224190000 +0000" stop="20261224230000 +0000" channel="baby-tv.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225030000 +0000" channel="baby-tv.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
+  <programme start="20261225002000 +0000" stop="20261225011500 +0000" channel="axn.br">
+    <title lang="pt">C.S.I. Miami</title>
+    <category lang="pt">Séries</category>
   </programme>
   <programme start="20261222210000 +0000" stop="20261222223000 +0000" channel="band-news.br">
     <title lang="pt">O É da Coisa</title>
@@ -2665,15 +2547,6 @@
   <programme start="20261224230000 +0000" stop="20261225010000 +0000" channel="band-sports.br">
     <title lang="pt">VT - Flamengo x Palmeiras</title>
     <category lang="pt">Esporte</category>
-  </programme>
-  <programme start="20261222190000 +0000" stop="20261222222000 +0000" channel="band.br">
-    <title lang="pt">Brasil Urgente</title>
-    <desc lang="pt">Os acontecimentos do dia, com foco na segurança, no transporte, na saúde, no trabalho e no comportamento do povo Brasileiro.</desc>
-    <category lang="pt">Informativo</category>
-  </programme>
-  <programme start="20261222214000 +0000" stop="20261222222000 +0000" channel="band.br">
-    <title lang="pt">Jornal do Rio</title>
-    <category lang="pt">Jornalismo</category>
   </programme>
   <programme start="20261222222000 +0000" stop="20261222233000 +0000" channel="band.br">
     <title lang="pt">Jornal da Band</title>
@@ -4257,11 +4130,6 @@
   <programme start="20261225001600 +0000" stop="20261225004000 +0000" channel="canal-do-boi.br">
     <title lang="pt">Terralmo Negócios Rurais</title>
     <category lang="pt">Variedades</category>
-  </programme>
-  <programme start="20261222220900 +0000" stop="20261222222000 +0000" channel="cartoon-network.br">
-    <title lang="pt">Clarêncio, o Otimista</title>
-    <desc lang="pt">Quando Clarêncio e Sumo roubam as batatas de Jeff, ele é obrigado a enfrentar sua fobia a germes e se aventura na aparentemente suja área de jogos.</desc>
-    <category lang="pt">Desenho</category>
   </programme>
   <programme start="20261222222000 +0000" stop="20261222223100 +0000" channel="cartoon-network.br">
     <title lang="pt">Clarêncio, o Otimista</title>
@@ -5905,11 +5773,6 @@
   <programme start="20261225001500 +0000" stop="20261225002800 +0000" channel="cartoon-network.br">
     <title lang="pt">Os Jovens Titãs em Ação</title>
     <desc lang="pt">Conheça Robin, Ciborgue, Estelar, Ravena e Mutano. Claro, eles ainda são super-heróis que salvam o dia, mas o que acontece quando terminam suas missões?</desc>
-    <category lang="pt">Desenho</category>
-  </programme>
-  <programme start="20261222221000 +0000" stop="20261222222100 +0000" channel="cartoonito.br">
-    <title lang="pt">Perninha em Obras</title>
-    <desc lang="pt">Quando o Prefeito Frangolino contrata os Looney Builders para construir um farol para Looneyburg, o tablet de Lola quebra e ela precisa confiar em si mesma.</desc>
     <category lang="pt">Desenho</category>
   </programme>
   <programme start="20261222222100 +0000" stop="20261222223300 +0000" channel="cartoonito.br">
@@ -8303,6 +8166,10 @@
     <title lang="pt">Dra. Sandra Lee: Casos Explosivos</title>
     <category lang="pt">Séries</category>
   </programme>
+  <programme start="20261225002300 +0000" stop="20261225011100 +0000" channel="discovery-home-and-health.br">
+    <title lang="pt">Dra. Sandra Lee: Casos Explosivos</title>
+    <category lang="pt">Séries</category>
+  </programme>
   <programme start="20261222221300 +0000" stop="20261222222400 +0000" channel="discovery-kids.br">
     <title lang="pt">O Show da Luna!</title>
     <category lang="pt">Infantil</category>
@@ -9473,6 +9340,11 @@
   <programme start="20261225001200 +0000" stop="20261225002300 +0000" channel="discovery-kids.br">
     <title lang="pt">Hello Kitty Super Style</title>
     <desc lang="pt">PI ressuscita um antigo esporte! Hello Kitty ajuda Zing a perceber que, às vezes, se divertir é mais importante do que vencer.</desc>
+    <category lang="pt">Desenho</category>
+  </programme>
+  <programme start="20261225002300 +0000" stop="20261225003400 +0000" channel="discovery-kids.br">
+    <title lang="pt">Hello Kitty Super Style</title>
+    <desc lang="pt">Rio cria um jogo superelaborado para os amigos. Mas quando Pinky começa a inventar regras novas, Artista Kitty entra em cena para que todos continuem se divertindo.</desc>
     <category lang="pt">Desenho</category>
   </programme>
   <programme start="20261222221200 +0000" stop="20261222230000 +0000" channel="discovery-science.br">
@@ -11090,165 +10962,8 @@
   <programme start="20261224233000 +0000" stop="20261225002000 +0000" channel="e.br">
     <title lang="pt">Botched</title>
   </programme>
-  <programme start="20261222220000 +0000" stop="20261222222000 +0000" channel="espn-2.br">
-    <title lang="pt">Sportscenter Abre o Jogo - Ao Vivo</title>
-    <desc lang="pt">Abertura da transmissão das grandes competições esportivas. Análises completas, materiais exclusivos e todas as últimas notícias sobre o evento que virá a seguir.</desc>
-  </programme>
-  <programme start="20261222222000 +0000" stop="20261223003000 +0000" channel="espn-2.br">
-    <title lang="pt">NBB: Unifacisa x Pato Basquete - Ao Vivo</title>
-    <desc lang="pt">O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação.</desc>
-  </programme>
-  <programme start="20261223003000 +0000" stop="20261223010000 +0000" channel="espn-2.br">
-    <title lang="pt">Show da Rodada da Premier League</title>
-    <desc lang="pt">Fique por dentro de tudo o que aconteceu na última rodada da Premier League, o Campeonato Inglês de futebol. Todos os gols e os principais lances da liga mais assistida ao redor do mundo.</desc>
-  </programme>
-  <programme start="20261223010000 +0000" stop="20261223033000 +0000" channel="espn-2.br">
-    <title lang="pt">NHL: Los Angeles Kings x Minnesota Wild - Ao Vivo</title>
-    <desc lang="pt">Toda a adrenalina da melhor liga de hóquei no gelo do planeta, com equipes dos Estados Unidos e Canadá disputando a Stanley Cup.</desc>
-  </programme>
-  <programme start="20261223033000 +0000" stop="20261223043000 +0000" channel="espn-2.br">
-    <title lang="pt">Sportscenter</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-  </programme>
-  <programme start="20261223043000 +0000" stop="20261223063000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - Logroño United x Barcelona</title>
-    <desc lang="pt">Logroño United e Barcelona se enfrentam pela oitavas da Copa da Rainha no Estádio Municipal Las Gaunas, Espanha.</desc>
-  </programme>
-  <programme start="20261223063000 +0000" stop="20261223083000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - Famalicão x Porto</title>
-    <desc lang="pt">Famalicão e Porto jogam pela 15ª rodada do Primeiro Turno do Campeonato Português, no Municipal de Famalicão, em Vila Nova de Famalicão, Portugal.</desc>
-  </programme>
-  <programme start="20261223083000 +0000" stop="20261223090000 +0000" channel="espn-2.br">
-    <title lang="pt">Show da Rodada da Premier League</title>
-    <desc lang="pt">Fique por dentro de tudo o que aconteceu na última rodada da Premier League, o Campeonato Inglês de futebol. Todos os gols e os principais lances da liga mais assistida ao redor do mundo.</desc>
-  </programme>
-  <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="espn-2.br">
-    <title lang="pt">Sportscenter</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-  </programme>
-  <programme start="20261223100000 +0000" stop="20261223110000 +0000" channel="espn-2.br">
-    <title lang="pt">Sportscenter</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-  </programme>
-  <programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - NFL: Denver Broncos x Las Vegas Raiders</title>
-    <desc lang="pt">Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano.</desc>
-  </programme>
-  <programme start="20261223120000 +0000" stop="20261223143000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - NBA: Denver Nuggets x La Clippers</title>
-    <desc lang="pt">As estrelas do basquete mostram suas habilidades na melhor liga do mundo. Jogos incríveis com emoção garantida.</desc>
-  </programme>
-  <programme start="20261223143000 +0000" stop="20261223163000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - Roma x Juventus</title>
-    <desc lang="pt">Roma e Juventus jogam pela 16ª rodada do Primeiro Turno do Campeonato Italiano, no Olímpico de Roma, em Roma, Itália.</desc>
-  </programme>
-  <programme start="20261223163000 +0000" stop="20261223173000 +0000" channel="espn-2.br">
-    <title lang="pt">Sportscenter</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-  </programme>
-  <programme start="20261223173000 +0000" stop="20261223192000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - NBB: Unifacisa x Pato Basquete</title>
-    <desc lang="pt">O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação.</desc>
-  </programme>
-  <programme start="20261223192000 +0000" stop="20261223211500 +0000" channel="espn-2.br">
-    <title lang="pt">VT - Milan x Como</title>
-    <desc lang="pt">Milan e Como jogam pela 16ª rodada do Primeiro Turno do Campeonato Italiano, no San Siro, em Milão, Itália.</desc>
-  </programme>
-  <programme start="20261223211500 +0000" stop="20261223213000 +0000" channel="espn-2.br">
-    <title lang="pt">Momento CBTênis</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-  </programme>
-  <programme start="20261223213000 +0000" stop="20261223223000 +0000" channel="espn-2.br">
-    <title lang="pt">Hipismo: Chi Geneva</title>
-    <desc lang="pt">Os grandes torneios do hipismo mundial estão aqui nos canais ESPN.</desc>
-  </programme>
-  <programme start="20261223223000 +0000" stop="20261223225000 +0000" channel="espn-2.br">
-    <title lang="pt">Sportscenter Abre o Jogo - Ao Vivo</title>
-    <desc lang="pt">Abertura da transmissão das grandes competições esportivas. Análises completas, materiais exclusivos e todas as últimas notícias sobre o evento que virá a seguir.</desc>
-  </programme>
-  <programme start="20261223225000 +0000" stop="20261224010000 +0000" channel="espn-2.br">
-    <title lang="pt">NBB: Corinthians x Minas - Ao Vivo</title>
-    <desc lang="pt">O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação.</desc>
-  </programme>
-  <programme start="20261224010000 +0000" stop="20261224030000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - Arsenal x Manchester United</title>
-    <desc lang="pt">Arsenal e Manchester United jogam pela 16ª rodada do Primeiro Turno da Campeonato Premier League, no Arsenal Stadium, em Londres, Reino Unido.</desc>
-  </programme>
-  <programme start="20261224030000 +0000" stop="20261224033000 +0000" channel="espn-2.br">
-    <title lang="pt">Show da Rodada da Premier League</title>
-    <desc lang="pt">Fique por dentro de tudo o que aconteceu na última rodada da Premier League, o Campeonato Inglês de futebol. Todos os gols e os principais lances da liga mais assistida ao redor do mundo.</desc>
-  </programme>
-  <programme start="20261224033000 +0000" stop="20261224043000 +0000" channel="espn-2.br">
-    <title lang="pt">Sportscenter</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-  </programme>
-  <programme start="20261224043000 +0000" stop="20261224063000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - Frosinone x Lazio</title>
-    <desc lang="pt">Frosinone e Lazio jogam pela 16ª rodada do Primeiro Turno do Campeonato Italiano, no Benito Stirpe, em Frosinone, Itália.</desc>
-  </programme>
-  <programme start="20261224063000 +0000" stop="20261224083000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - Rio Ave x Benfica</title>
-    <desc lang="pt">É a divisão de elite do futebol português e um dos maiores campeonatos da Europa. Acompanhe 18 clubes na luta pelo título e pelas vagas nas competições do continente.</desc>
-  </programme>
-  <programme start="20261224083000 +0000" stop="20261224090000 +0000" channel="espn-2.br">
-    <title lang="pt">Show da Rodada da EFL</title>
-    <desc lang="pt">Assista a todos os destaques de todas as partidas da rodada da 2ª Divisão do futebol da Inglaterra.</desc>
-  </programme>
-  <programme start="20261224090000 +0000" stop="20261224100000 +0000" channel="espn-2.br">
-    <title lang="pt">Sportscenter</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-  </programme>
-  <programme start="20261224100000 +0000" stop="20261224110000 +0000" channel="espn-2.br">
-    <title lang="pt">Sportscenter</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-  </programme>
-  <programme start="20261224110000 +0000" stop="20261224120000 +0000" channel="espn-2.br">
-    <title lang="pt">Bola da Vez: Hugo Jorge Bravo</title>
-    <desc lang="pt">O principal programa de entrevistas dos canais ESPN recebe grandes nomes do esporte nacional e internacional, que respondem às perguntas da bancada de entrevistadores.</desc>
-  </programme>
-  <programme start="20261224120000 +0000" stop="20261224140000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - NBB: Corinthians x Minas</title>
-    <desc lang="pt">O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação.</desc>
-  </programme>
-  <programme start="20261224140000 +0000" stop="20261224143000 +0000" channel="espn-2.br">
-    <title lang="pt">Show da Rodada do Italiano</title>
-    <desc lang="pt">O melhor resumo dos gols da Série A italiana logo depois de cada partida.</desc>
-  </programme>
-  <programme start="20261224143000 +0000" stop="20261224163000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - Chelsea x Aston Villa</title>
-    <desc lang="pt">Chelsea e Aston Villa jogam pela 16ª rodada do Primeiro Turno da Campeonato Premier League, no Stamford Bridge, em Londres, Reino Unido.</desc>
-  </programme>
-  <programme start="20261224163000 +0000" stop="20261224183000 +0000" channel="espn-2.br">
-    <title lang="pt">Adios Apache: Amistoso de Despedida de Carlos Tevez - Ao Vivo</title>
-    <category lang="pt">Esporte</category>
-  </programme>
-  <programme start="20261224163000 +0000" stop="20261224183000 +0000" channel="espn-2.br">
-    <title lang="pt">Amistoso de Despedida de Carlos Tevez - Ao Vivo</title>
-    <desc lang="pt">Adios Apache Amistoso de Despedida de Carlos Tevez jogam no .</desc>
-  </programme>
-  <programme start="20261224183000 +0000" stop="20261224193000 +0000" channel="espn-2.br">
-    <title lang="pt">VT - NFL: New England Patriots x Kansas City Chiefs</title>
-    <desc lang="pt">Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano.</desc>
-  </programme>
-  <programme start="20261224193000 +0000" stop="20261224203000 +0000" channel="espn-2.br">
-    <title lang="pt">Futebol Americano Universitário: Wyoming x Tulane - Ao Vivo</title>
-    <category lang="pt">Esporte</category>
-  </programme>
-  <programme start="20261224193000 +0000" stop="20261224203000 +0000" channel="espn-2.br">
-    <title lang="pt">Wyoming x Tulane - Ao Vivo</title>
-    <desc lang="pt">As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor liga de futebol americano do mundo.</desc>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224230000 +0000" channel="espn-2.br">
-    <title lang="pt">Futebol Americano Universitário: Wyoming x Tulane - Ao Vivo</title>
-    <category lang="pt">Esporte</category>
-  </programme>
-  <programme start="20261224203000 +0000" stop="20261224230000 +0000" channel="espn-2.br">
-    <title lang="pt">Wyoming x Tulane - Ao Vivo</title>
-    <desc lang="pt">As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor liga de futebol americano do mundo.</desc>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225010000 +0000" channel="espn-2.br">
-    <title lang="pt">ESPN Filmes: 30 for 30: Give Me The Ball!</title>
-    <desc lang="pt">Os melhores documentários esportivos da ESPN.</desc>
+  <programme start="20261225002000 +0000" stop="20261225011000 +0000" channel="e.br">
+    <title lang="pt">Botched</title>
   </programme>
   <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="espn-3.br">
     <title lang="pt">Futebol Americano Universitário: Toledo x Geórgia Southern - Ao Vivo</title>
@@ -12303,453 +12018,6 @@
   </programme>
   <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="fish-tv.br">
     <title lang="pt">Fish News</title>
-  </programme>
-  <programme start="20261222220300 +0000" stop="20261222222400 +0000" channel="food-network.br">
-    <title lang="pt">Delícias da Fazenda</title>
-  </programme>
-  <programme start="20261222222400 +0000" stop="20261222224500 +0000" channel="food-network.br">
-    <title lang="pt">Guy Fieri Entre Amigos</title>
-  </programme>
-  <programme start="20261222224500 +0000" stop="20261222230600 +0000" channel="food-network.br">
-    <title lang="pt">Receitas Curiosas com Alton Brown</title>
-  </programme>
-  <programme start="20261222230600 +0000" stop="20261222232700 +0000" channel="food-network.br">
-    <title lang="pt">Sabores da Fazenda com Molly</title>
-  </programme>
-  <programme start="20261222232700 +0000" stop="20261222234800 +0000" channel="food-network.br">
-    <title lang="pt">Na Pegada dos Food Trucks</title>
-  </programme>
-  <programme start="20261222234800 +0000" stop="20261223000900 +0000" channel="food-network.br">
-    <title lang="pt">Fica, Vai Ter Duff!</title>
-  </programme>
-  <programme start="20261223000900 +0000" stop="20261223003000 +0000" channel="food-network.br">
-    <title lang="pt">Lanchonetes Clássicas com Guy Fieri</title>
-    <desc lang="pt">Em Portland, Oregon, um ícone de 70 anos serve receitas autênticas da cidade natal de seu chef chinês. Em Oklahoma City, uma lanchonete se destaca pelos pratos com frango e pães.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261223003000 +0000" stop="20261223005100 +0000" channel="food-network.br">
-    <title lang="pt">Em Busca Do Bolo Perfeito</title>
-  </programme>
-  <programme start="20261223005100 +0000" stop="20261223011200 +0000" channel="food-network.br">
-    <title lang="pt">Cake Boss</title>
-  </programme>
-  <programme start="20261223011200 +0000" stop="20261223013300 +0000" channel="food-network.br">
-    <title lang="pt">Sabores da América com Michael Symon</title>
-    <desc lang="pt">No estado de Nova York, Michael prova uma versão de lasanha com 17 camadas, que inclui carne de porco e bacon. Ele também visita um café para ciclistas em Pittsburgh que faz hambúrgueres incríveis.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261223013300 +0000" stop="20261223015400 +0000" channel="food-network.br">
-    <title lang="pt">Deu Bolo! Com Buddy Valastro</title>
-    <desc lang="pt">A primavera está no ar durante a criação de buquês de cupcake. A estrutura é um problema para uma das equipes, enquanto a outra lida com um sabor forte demais. Buddy, sua irmã Madeline e o confeiteiro Joey são os jurados.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261223015400 +0000" stop="20261223023600 +0000" channel="food-network.br">
-    <title lang="pt">Bobby e Sophie</title>
-    <sub-title lang="pt">Delícias à Beira-Mar</sub-title>
-  </programme>
-  <programme start="20261223023600 +0000" stop="20261223025700 +0000" channel="food-network.br">
-    <title lang="pt">O Favorito dos Chefs</title>
-  </programme>
-  <programme start="20261223025700 +0000" stop="20261223031800 +0000" channel="food-network.br">
-    <title lang="pt">Refeição em 30 Minutos</title>
-    <desc lang="pt">Rachael Ray prepara uma versão caseira de um de seus pratos favoritos para viagem: o pad thai. Seu marido, John, completa a refeição com martínis com manjericão tailandês, e vodca com xarope de pimenta-de-Sichuan.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261223031800 +0000" stop="20261223040000 +0000" channel="food-network.br">
-    <title lang="pt">A Disputa dos Confeiteiros: Primavera</title>
-  </programme>
-  <programme start="20261223040000 +0000" stop="20261223044200 +0000" channel="food-network.br">
-    <title lang="pt">Corre, Compra E Cozinha: O Desafio De Alex</title>
-    <desc lang="pt">Alex Guarnaschelli cria uma nova versão de nachos sem queijo. Quando os competidores pegam carrinhos com menos de cinco ingredientes, entre doces e salgados, Alex aceita o desafio de criar um prato impressionante.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261223044200 +0000" stop="20261223050300 +0000" channel="food-network.br">
-    <title lang="pt">Em Busca do Taco Perfeito</title>
-  </programme>
-  <programme start="20261223050300 +0000" stop="20261223052400 +0000" channel="food-network.br">
-    <title lang="pt">Cozinhando no Quintal com Michael Symon</title>
-  </programme>
-  <programme start="20261223052400 +0000" stop="20261223060600 +0000" channel="food-network.br">
-    <title lang="pt">Bolo Perfeito: A Competição</title>
-  </programme>
-  <programme start="20261223060600 +0000" stop="20261223064800 +0000" channel="food-network.br">
-    <title lang="pt">A Guerra dos Bolos</title>
-    <desc lang="pt">Quatro fantásticos confeiteiros vão disputar quem vai levar seu bolo para ser destaque de uma festa que vai celebrar os setenta e cinco anos da clássica série de quadrinhos "Archie".</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261223064800 +0000" stop="20261223073000 +0000" channel="food-network.br">
-    <title lang="pt">Bobby Flay: Ameaça Tripla</title>
-  </programme>
-  <programme start="20261223073000 +0000" stop="20261223081200 +0000" channel="food-network.br">
-    <title lang="pt">Bobby Flay: Ameaça Tripla</title>
-  </programme>
-  <programme start="20261223081200 +0000" stop="20261223083900 +0000" channel="food-network.br">
-    <title lang="pt">Drinques pelo Mundo</title>
-  </programme>
-  <programme start="20261223083900 +0000" stop="20261223090000 +0000" channel="food-network.br">
-    <title lang="pt">Na Pegada dos Food Trucks</title>
-  </programme>
-  <programme start="20261223090000 +0000" stop="20261223094800 +0000" channel="food-network.br">
-    <title lang="pt">Chopped: Júnior</title>
-  </programme>
-  <programme start="20261223094800 +0000" stop="20261223100900 +0000" channel="food-network.br">
-    <title lang="pt">Comidas de Praia com Katie Lee</title>
-  </programme>
-  <programme start="20261223100900 +0000" stop="20261223103000 +0000" channel="food-network.br">
-    <title lang="pt">Sabores da Itália</title>
-    <desc lang="pt">Giada De Laurentiis prepara deliciosas entradas usando apenas ingredientes frescos, provando que o jantar pode ser preparado de forma rápida e fácil sem precisar usar uma lata ou caixa.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261223103000 +0000" stop="20261223111200 +0000" channel="food-network.br">
-    <title lang="pt">Confeiteiro Número 1</title>
-    <sub-title lang="pt">A Competição</sub-title>
-  </programme>
-  <programme start="20261223111200 +0000" stop="20261223115400 +0000" channel="food-network.br">
-    <title lang="pt">Comidas Exóticas</title>
-  </programme>
-  <programme start="20261223115400 +0000" stop="20261223123600 +0000" channel="food-network.br">
-    <title lang="pt">Chef Alex Contra Todos</title>
-  </programme>
-  <programme start="20261223123600 +0000" stop="20261223131800 +0000" channel="food-network.br">
-    <title lang="pt">Bobby Flay: Ameaça Tripla</title>
-  </programme>
-  <programme start="20261223131800 +0000" stop="20261223140000 +0000" channel="food-network.br">
-    <title lang="pt">A Guerra dos Bolos</title>
-    <desc lang="pt">Quatro fantásticos confeiteiros vão disputar quem vai levar seu bolo para ser destaque de uma festa que vai celebrar os setenta e cinco anos da clássica série de quadrinhos "Archie".</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261223140000 +0000" stop="20261223142100 +0000" channel="food-network.br">
-    <title lang="pt">Receitas de Humor da Daphne</title>
-  </programme>
-  <programme start="20261223142100 +0000" stop="20261223144200 +0000" channel="food-network.br">
-    <title lang="pt">Delícias da Miss Brown</title>
-  </programme>
-  <programme start="20261223144200 +0000" stop="20261223150300 +0000" channel="food-network.br">
-    <title lang="pt">Kitchen Boss</title>
-  </programme>
-  <programme start="20261223150300 +0000" stop="20261223154500 +0000" channel="food-network.br">
-    <title lang="pt">Chopped</title>
-    <sub-title lang="pt">Doce Desafio</sub-title>
-  </programme>
-  <programme start="20261223154500 +0000" stop="20261223160600 +0000" channel="food-network.br">
-    <title lang="pt">Em Busca do Taco Perfeito</title>
-  </programme>
-  <programme start="20261223160600 +0000" stop="20261223164800 +0000" channel="food-network.br">
-    <title lang="pt">Food Truck: A Grande Corrida</title>
-    <desc lang="pt">Em Redondo Beach, o convidado especial e vice-campeão da temporada, Seoul Sausage, desafia as equipes a preparar um almoço revolucionário e vendê-lo no calçadão. Uma equipe luta para encontrar seu ritmo.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261223164800 +0000" stop="20261223173000 +0000" channel="food-network.br">
-    <title lang="pt">Batalha do Churrasco: Flay vs Symon</title>
-    <desc lang="pt">Um verdadeiro mestre do churrasco precisa ser capaz de lidar com qualquer condição para assar sua carne, e é o que os competidores vão ter que mostrar, sob a orientação dos capitães Bobby Flay, Michael Simon e Eddie Jackson.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261223173000 +0000" stop="20261223181200 +0000" channel="food-network.br">
-    <title lang="pt">A Guerra dos Cupcakes</title>
-    <desc lang="pt">Quatro talentosos confeiteiros de cupcakes tentam impressionar a jurada Jessica Alba, numa disputa pela chance de servir cupcakes orgânicos na festa de lançamento de sua marca, The Honest Company.</desc>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261223181200 +0000" stop="20261223185400 +0000" channel="food-network.br">
-    <title lang="pt">A Batalha dos Carrinhos</title>
-  </programme>
-  <programme start="20261223185400 +0000" stop="20261223193600 +0000" channel="food-network.br">
-    <title lang="pt">Confeiteiro Número 1</title>
-    <sub-title lang="pt">A Competição</sub-title>
-  </programme>
-  <programme start="20261223193600 +0000" stop="20261223201800 +0000" channel="food-network.br">
-    <title lang="pt">A Guerra dos Bolos</title>
-    <desc lang="pt">Um dos mais bem-sucedidos games da história é a bola da vez: Minecraft! Uma grande festa será dada para celebrar o sucesso do jogo, e a gestora de marcas para o jogo, Lydia Winters, vai ajudar os jurados.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261223201800 +0000" stop="20261223210000 +0000" channel="food-network.br">
-    <title lang="pt">Bobby Flay: Ameaça Tripla</title>
-  </programme>
-  <programme start="20261223210000 +0000" stop="20261223214200 +0000" channel="food-network.br">
-    <title lang="pt">Chef Alex Contra Todos</title>
-  </programme>
-  <programme start="20261223214200 +0000" stop="20261223220300 +0000" channel="food-network.br">
-    <title lang="pt">Cozinha à la Fieri</title>
-    <desc lang="pt">Guy ensina um lanche fácil para levar em um piquenique: sanduíche de peru assado com geleia de cebola e cranberry, além de um petisco com pretzel e dois tipos de queijo.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261223220300 +0000" stop="20261223222400 +0000" channel="food-network.br">
-    <title lang="pt">Cozinha à la Fieri</title>
-    <desc lang="pt">Guy Fieri faz uma viagem cheia de sabor e recorda com pratos inspirados em sua viagem à Espanha.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261223222400 +0000" stop="20261223224500 +0000" channel="food-network.br">
-    <title lang="pt">Brunch com Bobby</title>
-    <desc lang="pt">Mingau de aveia crocante coberto com bordo; salmão Benedict com abacate; minipanquecas com açúcar de canela; chocolate quente com marshmallow assado.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261223224500 +0000" stop="20261223230600 +0000" channel="food-network.br">
-    <title lang="pt">Sabores da Fazenda com Molly</title>
-  </programme>
-  <programme start="20261223230600 +0000" stop="20261223234800 +0000" channel="food-network.br">
-    <title lang="pt">Show de Cozinha</title>
-    <desc lang="pt">A equipe de Show de Cozinha começa cedo com um café da manhã de campeões. Sunny Anderson começa com um hambúrguer matinal, e o ex-jogador de futebol Nick Mangold prepara seu prato campeão.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261223234800 +0000" stop="20261224003000 +0000" channel="food-network.br">
-    <title lang="pt">A Disputa dos Confeiteiros: Primavera</title>
-  </programme>
-  <programme start="20261224003000 +0000" stop="20261224005100 +0000" channel="food-network.br">
-    <title lang="pt">Selena + Restaurante</title>
-  </programme>
-  <programme start="20261224005100 +0000" stop="20261224011200 +0000" channel="food-network.br">
-    <title lang="pt">Kitchen Boss</title>
-    <desc lang="pt">Buddy adora experimentar coisas novas. Hoje, ele vai testar o sabor asiático preparando um tartare de atum com wontons crocantes, um delicioso mahi mahi com macadâmia, e espinafre com alho e gengibre.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261224011200 +0000" stop="20261224013300 +0000" channel="food-network.br">
-    <title lang="pt">Homem vs. Comida</title>
-    <desc lang="pt">O frenesi gastronômico de Casey Webb o leva até Cleveland. Ele experimenta uma porção de carne enlatada gigante, um sundae de sorvete de caramelo em uma máquina do tempo doce e um churrasco grego de tamanho olímpico.</desc>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261224013300 +0000" stop="20261224015400 +0000" channel="food-network.br">
-    <title lang="pt">Sabores da Itália</title>
-    <desc lang="pt">Se você tem filhos, a última coisa que quer é comer alimentos para crianças todas as noites da semana. Giada De Laurentiis mostra receitas deliciosas que crianças e adultos vão saborear juntos.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261224015400 +0000" stop="20261224023600 +0000" channel="food-network.br">
-    <title lang="pt">A Guerra dos Cupcakes</title>
-    <desc lang="pt">Quatro confeiteiros criativos precisam liberar sua criança interior para ter a chance de servir suas criações no baile de gala da feira Chicago Toy and Game. Nancy Zwiers é a jurada convidada.</desc>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261224023600 +0000" stop="20261224025700 +0000" channel="food-network.br">
-    <title lang="pt">Sabores da Fazenda com Molly</title>
-    <desc lang="pt">Nick constrói uma pista de boliche enquanto Molly faz sanduíches de carne louca, nachos de waffle de batata-doce e bolinhos de coco em formato de bola de boliche para os amigos.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261224025700 +0000" stop="20261224033900 +0000" channel="food-network.br">
-    <title lang="pt">Desafio no Grill</title>
-    <desc lang="pt">Em Austin, Texas, onde a comida tex-mex e o churrasco dominam a cultura culinária, Jay, Evan, Laura e Arturo disputam o prêmio de 10 mil dólares usando ingredientes como coração de boi e nopal, um cacto comestível.</desc>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261224033900 +0000" stop="20261224042100 +0000" channel="food-network.br">
-    <title lang="pt">O Gênio da Confeitaria</title>
-  </programme>
-  <programme start="20261224042100 +0000" stop="20261224050300 +0000" channel="food-network.br">
-    <title lang="pt">Chef Alex Contra Todos</title>
-  </programme>
-  <programme start="20261224050300 +0000" stop="20261224052400 +0000" channel="food-network.br">
-    <title lang="pt">Comidas de Praia com Katie Lee</title>
-  </programme>
-  <programme start="20261224052400 +0000" stop="20261224060600 +0000" channel="food-network.br">
-    <title lang="pt">Bolo Perfeito: A Competição</title>
-    <desc lang="pt">Os confeiteiros preparam um bolo para a inauguração do novo restaurante de Michael Symon em Las Vegas. Quem vencerá a disputa?</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261224060600 +0000" stop="20261224064800 +0000" channel="food-network.br">
-    <title lang="pt">A Guerra dos Bolos</title>
-    <desc lang="pt">Quatro fantásticos confeiteiros vão se enfrentar e representar dinossauros em forma de bolo. Apenas um deles vai levar sua criação para ser o ponto central de uma grande festa e, de quebra, ganhar dez mil dólares.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261224064800 +0000" stop="20261224073000 +0000" channel="food-network.br">
-    <title lang="pt">Bobby Flay: Ameaça Tripla</title>
-  </programme>
-  <programme start="20261224073000 +0000" stop="20261224081200 +0000" channel="food-network.br">
-    <title lang="pt">Bobby Flay: Ameaça Tripla</title>
-  </programme>
-  <programme start="20261224081200 +0000" stop="20261224090000 +0000" channel="food-network.br">
-    <title lang="pt">Drinques pelo Mundo</title>
-  </programme>
-  <programme start="20261224090000 +0000" stop="20261224094800 +0000" channel="food-network.br">
-    <title lang="pt">Bobby Flay: Ameaça Tripla</title>
-  </programme>
-  <programme start="20261224094800 +0000" stop="20261224103000 +0000" channel="food-network.br">
-    <title lang="pt">Chef Alex Contra Todos</title>
-  </programme>
-  <programme start="20261224103000 +0000" stop="20261224105000 +0000" channel="food-network.br">
-    <title lang="pt">Cozinha à la Fieri</title>
-    <desc lang="pt">Guy Fieri revisa clássicos da comida caseira, começando com o bolo de carne moída andouille, e batata fingerling assada com molho barbecue. Para beber, ele faz um coquetel com uísque, cereja e bacon.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261224105000 +0000" stop="20261224113200 +0000" channel="food-network.br">
-    <title lang="pt">Cozinha à la Fieri</title>
-    <desc lang="pt">É o Dia de Ação de Graças, e Guy Fieri e seus amigos chefes preparam a melhor festa. Guy serve comidas tradicionais e dá uma reviravolta, para sabores mais ricos e uma mesa divertida.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261224113200 +0000" stop="20261224115400 +0000" channel="food-network.br">
-    <title lang="pt">Sabores da Fazenda com Molly</title>
-  </programme>
-  <programme start="20261224115400 +0000" stop="20261224123600 +0000" channel="food-network.br">
-    <title lang="pt">Show de Cozinha</title>
-    <desc lang="pt">A equipe de Show de Cozinha inova no cardápio de café da manhã com receitas agridoces, incluindo um sanduíche Monte Cristo, mochas mexicanos, panquecas de s'mores e muito mais.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261224123600 +0000" stop="20261224131800 +0000" channel="food-network.br">
-    <title lang="pt">A Disputa dos Confeiteiros: Primavera</title>
-    <desc lang="pt">Ali Khan desafia os confeiteiros a criarem ovos comestíveis com um sabor supressa e um pintinho decorativo. Depois eles tentam impressionar os jurados com seus coelhinhos espetaculares.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261224131800 +0000" stop="20261224140000 +0000" channel="food-network.br">
-    <title lang="pt">Chopped: O Desafio</title>
-  </programme>
-  <programme start="20261224140000 +0000" stop="20261224142100 +0000" channel="food-network.br">
-    <title lang="pt">Delícias da Miss Brown</title>
-    <desc lang="pt">Kardea convia a tia TC para um brunch sulista. Essa refeição perfeitamente sulista inclui Canjica com Camarão à Moda de Charleston, Pãezinhos Caseiros de Leitelho cobertos com Geleia de Damasco, e um Frapê Cremoso de Avelã.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261224142100 +0000" stop="20261224144200 +0000" channel="food-network.br">
-    <title lang="pt">Delícias da Fazenda</title>
-  </programme>
-  <programme start="20261224144200 +0000" stop="20261224150300 +0000" channel="food-network.br">
-    <title lang="pt">Guy Fieri Entre Amigos</title>
-  </programme>
-  <programme start="20261224150300 +0000" stop="20261224152400 +0000" channel="food-network.br">
-    <title lang="pt">Receitas Curiosas com Alton Brown</title>
-  </programme>
-  <programme start="20261224152400 +0000" stop="20261224154500 +0000" channel="food-network.br">
-    <title lang="pt">Sabores da Fazenda com Molly</title>
-  </programme>
-  <programme start="20261224154500 +0000" stop="20261224160600 +0000" channel="food-network.br">
-    <title lang="pt">Na Pegada dos Food Trucks</title>
-  </programme>
-  <programme start="20261224160600 +0000" stop="20261224162700 +0000" channel="food-network.br">
-    <title lang="pt">Fica, Vai Ter Duff!</title>
-  </programme>
-  <programme start="20261224162700 +0000" stop="20261224164800 +0000" channel="food-network.br">
-    <title lang="pt">Lanchonetes Clássicas com Guy Fieri</title>
-    <desc lang="pt">Guy Fieri visita um estabelecimento peculiar em Fargo, Dakota do Norte, que combina churrasco com macarrão, e um restaurante mexicano na Flórida que prepara receitas autênticas dentro de um posto de gasolina.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261224164800 +0000" stop="20261224173000 +0000" channel="food-network.br">
-    <title lang="pt">Batalha do Churrasco: Flay vs Symon</title>
-    <desc lang="pt">Os times celebram uma tradição americana clássica: fazer churrasco no estacionamento de estádios e ginásios usando o carro como base. Os capitães orientam seus competidores explorando sucessos de público.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261224173000 +0000" stop="20261224175100 +0000" channel="food-network.br">
-    <title lang="pt">Cake Boss</title>
-  </programme>
-  <programme start="20261224175100 +0000" stop="20261224181200 +0000" channel="food-network.br">
-    <title lang="pt">Em Busca Do Bolo Perfeito</title>
-  </programme>
-  <programme start="20261224181200 +0000" stop="20261224183300 +0000" channel="food-network.br">
-    <title lang="pt">Sabores da América com Michael Symon</title>
-    <desc lang="pt">Michael visita uma cervejaria que serve asa de frango com molho de chipotle e bordo. Em Indianapolis, ele prova uma costela de porco que é defumada e frita em imersão para ficar suculenta e crocante.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261224183300 +0000" stop="20261224185400 +0000" channel="food-network.br">
-    <title lang="pt">Deu Bolo! Com Buddy Valastro</title>
-    <desc lang="pt">A primavera está no ar durante a criação de buquês de cupcake. A estrutura é um problema para uma das equipes, enquanto a outra lida com um sabor forte demais. Buddy, sua irmã Madeline e o confeiteiro Joey são os jurados.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261224185400 +0000" stop="20261224193600 +0000" channel="food-network.br">
-    <title lang="pt">Bobby e Sophie</title>
-    <sub-title lang="pt">Delícias à Beira-Mar</sub-title>
-  </programme>
-  <programme start="20261224193600 +0000" stop="20261224195700 +0000" channel="food-network.br">
-    <title lang="pt">O Favorito dos Chefs</title>
-  </programme>
-  <programme start="20261224195700 +0000" stop="20261224201800 +0000" channel="food-network.br">
-    <title lang="pt">Refeição em 30 Minutos</title>
-  </programme>
-  <programme start="20261224201800 +0000" stop="20261224210000 +0000" channel="food-network.br">
-    <title lang="pt">A Disputa dos Confeiteiros: Primavera</title>
-    <desc lang="pt">Ali Khan desafia os confeiteiros a criarem ovos comestíveis com um sabor supressa e um pintinho decorativo. Depois eles tentam impressionar os jurados com seus coelhinhos espetaculares.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224214200 +0000" channel="food-network.br">
-    <title lang="pt">Chopped: O Desafio</title>
-  </programme>
-  <programme start="20261224214200 +0000" stop="20261224220300 +0000" channel="food-network.br">
-    <title lang="pt">Delícias da Miss Brown</title>
-    <desc lang="pt">Kardea Brown convida KJ Kearney para provar os melhores pratos de Charleston. Ela faz um sanduíche de costeleta de porco frita com torradas texanas, salada de repolho verde ralada com chalotas e pudim de banana caseiro.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261224220300 +0000" stop="20261224222400 +0000" channel="food-network.br">
-    <title lang="pt">Delícias da Fazenda</title>
-  </programme>
-  <programme start="20261224222400 +0000" stop="20261224224500 +0000" channel="food-network.br">
-    <title lang="pt">Guy Fieri Entre Amigos</title>
-  </programme>
-  <programme start="20261224224500 +0000" stop="20261224230600 +0000" channel="food-network.br">
-    <title lang="pt">Receitas Curiosas com Alton Brown</title>
-  </programme>
-  <programme start="20261224230600 +0000" stop="20261224232700 +0000" channel="food-network.br">
-    <title lang="pt">Sabores da Fazenda com Molly</title>
-  </programme>
-  <programme start="20261224232700 +0000" stop="20261224234800 +0000" channel="food-network.br">
-    <title lang="pt">Na Pegada dos Food Trucks</title>
-  </programme>
-  <programme start="20261224234800 +0000" stop="20261225000900 +0000" channel="food-network.br">
-    <title lang="pt">Fica, Vai Ter Duff!</title>
-  </programme>
-  <programme start="20261225000900 +0000" stop="20261225003000 +0000" channel="food-network.br">
-    <title lang="pt">Lanchonetes Clássicas com Guy Fieri</title>
-    <desc lang="pt">Guy Fieri visita um estabelecimento peculiar em Fargo, Dakota do Norte, que combina churrasco com macarrão, e um restaurante mexicano na Flórida que prepara receitas autênticas dentro de um posto de gasolina.</desc>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261222190000 +0000" stop="20261222230000 +0000" channel="fx.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261222230000 +0000" stop="20261223030000 +0000" channel="fx.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223030000 +0000" stop="20261223070000 +0000" channel="fx.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223070000 +0000" stop="20261223110000 +0000" channel="fx.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223110000 +0000" stop="20261223150000 +0000" channel="fx.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223150000 +0000" stop="20261223190000 +0000" channel="fx.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223190000 +0000" stop="20261223230000 +0000" channel="fx.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223230000 +0000" stop="20261224030000 +0000" channel="fx.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224030000 +0000" stop="20261224070000 +0000" channel="fx.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224070000 +0000" stop="20261224110000 +0000" channel="fx.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224110000 +0000" stop="20261224150000 +0000" channel="fx.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224150000 +0000" stop="20261224190000 +0000" channel="fx.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224190000 +0000" stop="20261224230000 +0000" channel="fx.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225030000 +0000" channel="fx.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
   </programme>
   <programme start="20261222210000 +0000" stop="20261222230000 +0000" channel="globo-news.br">
     <title lang="pt">Jornal GloboNews - Edição Das 18h - Ao Vivo</title>
@@ -14114,11 +13382,6 @@
   <programme start="20261225000000 +0000" stop="20261225012700 +0000" channel="gloob.br">
     <title lang="pt">Cine Gloob: Trolls</title>
     <category lang="pt">Filme</category>
-  </programme>
-  <programme start="20261222221500 +0000" stop="20261222222000 +0000" channel="gloobinho.br">
-    <title lang="pt">Pipas</title>
-    <desc lang="pt">Depois de Dracão solucionar um mistério antes de Dado, ele aproveita o sumiço de um bolo da Sra. Novelo para provar que é o melhor detetive.</desc>
-    <category lang="pt">Infantil</category>
   </programme>
   <programme start="20261222222000 +0000" stop="20261222223000 +0000" channel="gloobinho.br">
     <title lang="pt">Alice &amp; Lewis</title>
@@ -15690,6 +14953,11 @@
   </programme>
   <programme start="20261225001000 +0000" stop="20261225002000 +0000" channel="gloobinho.br">
     <title lang="pt">Ursinhos Carinhosos</title>
+  </programme>
+  <programme start="20261225002000 +0000" stop="20261225003000 +0000" channel="gloobinho.br">
+    <title lang="pt">Senninha Na Pista Maluca</title>
+    <desc lang="pt">Senninha, JJ e Gabi vão para a Pista Maluca descobrir qual deles é mais rápido que um famoso cometa. Vai ser uma competição de outro mundo.</desc>
+    <category lang="pt">Desenho</category>
   </programme>
   <programme start="20261222220000 +0000" stop="20261222224300 +0000" channel="gnt.br">
     <title lang="pt">Cozinha Prática Com Rita Lobo</title>
@@ -17482,11 +16750,6 @@
     <desc lang="pt">Os primos transformam a cozinha antiquada de um chef profissional com uma reforma com elementos modernos.</desc>
     <category lang="pt">Reality Show</category>
   </programme>
-  <programme start="20261222215100 +0000" stop="20261222221900 +0000" channel="history-2.br">
-    <title lang="pt">Eu Estava Lá</title>
-    <sub-title lang="pt">Assassino Em Série Em Chicago</sub-title>
-    <desc lang="pt">Theo Wilson viaja para a cidade de Chicago em 1893 e se encontra no covil do primeiro e notório serial killer dos Estados Unidos: H.H. Holmes.</desc>
-  </programme>
   <programme start="20261222221900 +0000" stop="20261222224700 +0000" channel="history-2.br">
     <title lang="pt">Eu Estava Lá</title>
     <sub-title lang="pt">Batalha de Stalingrado</sub-title>
@@ -17820,262 +17083,6 @@
     <title lang="pt">Em Busca do DNA de Jesus</title>
     <desc lang="pt">Este especial vai em busca dos descendentes do homem mais famoso da história: Jesus. Porque se ele andou pela Terra, pode ter formado uma família e seus descendentes podem estar vivendo entre nós.</desc>
   </programme>
-  <programme start="20261222221500 +0000" stop="20261222224000 +0000" channel="history-channel.br">
-    <title lang="pt">Aberto Para Compras</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261222224000 +0000" stop="20261222233000 +0000" channel="history-channel.br">
-    <title lang="pt">Caçadores de Relíquias</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261222233000 +0000" stop="20261223002000 +0000" channel="history-channel.br">
-    <title lang="pt">Caçadores de Relíquias</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223002000 +0000" stop="20261223011000 +0000" channel="history-channel.br">
-    <title lang="pt">Caçadores de Relíquias</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223011000 +0000" stop="20261223015500 +0000" channel="history-channel.br">
-    <title lang="pt">Caçadores de Relíquias</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223015500 +0000" stop="20261223024500 +0000" channel="history-channel.br">
-    <title lang="pt">Caçadores de Relíquias</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223024500 +0000" stop="20261223033500 +0000" channel="history-channel.br">
-    <title lang="pt">Caçadores de Relíquias</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223033500 +0000" stop="20261223042000 +0000" channel="history-channel.br">
-    <title lang="pt">Inexplicável</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223042000 +0000" stop="20261223050500 +0000" channel="history-channel.br">
-    <title lang="pt">Inexplicável</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223050500 +0000" stop="20261223055000 +0000" channel="history-channel.br">
-    <title lang="pt">Inexplicável</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223055000 +0000" stop="20261223063500 +0000" channel="history-channel.br">
-    <title lang="pt">Grandes Mistérios da História Com Laurence Fishburne</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223063500 +0000" stop="20261223072000 +0000" channel="history-channel.br">
-    <title lang="pt">Grandes Mistérios da História Com Laurence Fishburne</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223072000 +0000" stop="20261223080500 +0000" channel="history-channel.br">
-    <title lang="pt">Grandes Mistérios da História Com Laurence Fishburne</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223080500 +0000" stop="20261223090000 +0000" channel="history-channel.br">
-    <title lang="pt">Grandes Mistérios da História Com Laurence Fishburne</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223090000 +0000" stop="20261223094500 +0000" channel="history-channel.br">
-    <title lang="pt">O Melhor De... Trato Feito</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223094500 +0000" stop="20261223103000 +0000" channel="history-channel.br">
-    <title lang="pt">O Melhor De... Trato Feito</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223103000 +0000" stop="20261223112000 +0000" channel="history-channel.br">
-    <title lang="pt">Trato Feito</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223112000 +0000" stop="20261223121000 +0000" channel="history-channel.br">
-    <title lang="pt">O Melhor de Caçadores de Relíquias</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223121000 +0000" stop="20261223130000 +0000" channel="history-channel.br">
-    <title lang="pt">O Segredo do Rancho Skinwalker</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223130000 +0000" stop="20261223135000 +0000" channel="history-channel.br">
-    <title lang="pt">Mistérios Revelados</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223135000 +0000" stop="20261223144000 +0000" channel="history-channel.br">
-    <title lang="pt">Grandes Mistérios da História Com Laurence Fishburne</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223144000 +0000" stop="20261223153000 +0000" channel="history-channel.br">
-    <title lang="pt">Inexplicável</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223153000 +0000" stop="20261223162000 +0000" channel="history-channel.br">
-    <title lang="pt">Mistérios Inexplorados Com Danny Trejo</title>
-    <category lang="pt">Documentário</category>
-  </programme>
-  <programme start="20261223162000 +0000" stop="20261223165500 +0000" channel="history-channel.br">
-    <title lang="pt">Parados Na Fronteira</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223165500 +0000" stop="20261223174500 +0000" channel="history-channel.br">
-    <title lang="pt">Mistérios Revelados</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223174500 +0000" stop="20261223183500 +0000" channel="history-channel.br">
-    <title lang="pt">Mistérios Revelados</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223183500 +0000" stop="20261223192500 +0000" channel="history-channel.br">
-    <title lang="pt">Mistérios Revelados</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223192500 +0000" stop="20261223201500 +0000" channel="history-channel.br">
-    <title lang="pt">Grandes Mistérios da História</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223201500 +0000" stop="20261223210500 +0000" channel="history-channel.br">
-    <title lang="pt">Grandes Mistérios da História</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223210500 +0000" stop="20261223215500 +0000" channel="history-channel.br">
-    <title lang="pt">Grandes Mistérios da História</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223215500 +0000" stop="20261223222500 +0000" channel="history-channel.br">
-    <title lang="pt">Insurgentes</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223222500 +0000" stop="20261223225000 +0000" channel="history-channel.br">
-    <title lang="pt">Insurgentes</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223225000 +0000" stop="20261223234000 +0000" channel="history-channel.br">
-    <title lang="pt">Alienígenas do Passado</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223234000 +0000" stop="20261224011000 +0000" channel="history-channel.br">
-    <title lang="pt">Alienígenas do Passado</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224011000 +0000" stop="20261224015500 +0000" channel="history-channel.br">
-    <title lang="pt">Alienígenas do Passado</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224015500 +0000" stop="20261224024500 +0000" channel="history-channel.br">
-    <title lang="pt">Alienígenas do Passado</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224024500 +0000" stop="20261224033500 +0000" channel="history-channel.br">
-    <title lang="pt">Alienígenas do Passado</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224033500 +0000" stop="20261224042000 +0000" channel="history-channel.br">
-    <title lang="pt">Alienígenas do Passado</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224042000 +0000" stop="20261224050500 +0000" channel="history-channel.br">
-    <title lang="pt">Alienígenas do Passado</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224050500 +0000" stop="20261224055000 +0000" channel="history-channel.br">
-    <title lang="pt">Alienígenas do Passado</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224055000 +0000" stop="20261224063500 +0000" channel="history-channel.br">
-    <title lang="pt">Alienígenas do Passado</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224063500 +0000" stop="20261224072000 +0000" channel="history-channel.br">
-    <title lang="pt">Alienígenas do Passado</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224072000 +0000" stop="20261224081000 +0000" channel="history-channel.br">
-    <title lang="pt">Alienígenas do Passado</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224081000 +0000" stop="20261224090000 +0000" channel="history-channel.br">
-    <title lang="pt">Alienígenas do Passado</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224090000 +0000" stop="20261224094500 +0000" channel="history-channel.br">
-    <title lang="pt">O Melhor De... Trato Feito</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224094500 +0000" stop="20261224103000 +0000" channel="history-channel.br">
-    <title lang="pt">O Melhor De... Trato Feito</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224103000 +0000" stop="20261224111500 +0000" channel="history-channel.br">
-    <title lang="pt">Trato Feito</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224111500 +0000" stop="20261224120500 +0000" channel="history-channel.br">
-    <title lang="pt">O Melhor de Caçadores de Relíquias</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224120500 +0000" stop="20261224125500 +0000" channel="history-channel.br">
-    <title lang="pt">O Segredo do Rancho Skinwalker</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224125500 +0000" stop="20261224134500 +0000" channel="history-channel.br">
-    <title lang="pt">Mistérios Revelados</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224134500 +0000" stop="20261224143500 +0000" channel="history-channel.br">
-    <title lang="pt">Grandes Mistérios da História Com Laurence Fishburne</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224143500 +0000" stop="20261224153000 +0000" channel="history-channel.br">
-    <title lang="pt">Inexplicável</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224153000 +0000" stop="20261224162000 +0000" channel="history-channel.br">
-    <title lang="pt">Mistérios Inexplorados Com Danny Trejo</title>
-    <category lang="pt">Documentário</category>
-  </programme>
-  <programme start="20261224162000 +0000" stop="20261224165000 +0000" channel="history-channel.br">
-    <title lang="pt">Parados Na Fronteira</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224165000 +0000" stop="20261224174000 +0000" channel="history-channel.br">
-    <title lang="pt">Inexplicável</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224174000 +0000" stop="20261224183000 +0000" channel="history-channel.br">
-    <title lang="pt">Inexplicável</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224183000 +0000" stop="20261224192000 +0000" channel="history-channel.br">
-    <title lang="pt">Inexplicável</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224192000 +0000" stop="20261224201000 +0000" channel="history-channel.br">
-    <title lang="pt">Inacreditável Com Dan Aykroyd</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224201000 +0000" stop="20261224210000 +0000" channel="history-channel.br">
-    <title lang="pt">Inacreditável Com Dan Aykroyd</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261224215000 +0000" channel="history-channel.br">
-    <title lang="pt">Inacreditável Com Dan Aykroyd</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224215000 +0000" stop="20261224221500 +0000" channel="history-channel.br">
-    <title lang="pt">Esquadrão UFO</title>
-    <category lang="pt">Documentário</category>
-  </programme>
-  <programme start="20261224221500 +0000" stop="20261224224000 +0000" channel="history-channel.br">
-    <title lang="pt">Esquadrão UFO</title>
-    <category lang="pt">Documentário</category>
-  </programme>
-  <programme start="20261224224000 +0000" stop="20261224233000 +0000" channel="history-channel.br">
-    <title lang="pt">Alienígenas do Passado</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225002000 +0000" channel="history-channel.br">
-    <title lang="pt">Alienígenas do Passado</title>
-    <category lang="pt">Séries</category>
-  </programme>
   <programme start="20261222221500 +0000" stop="20261222224000 +0000" channel="history.br">
     <title lang="pt">Aberto Para Compras</title>
   </programme>
@@ -18322,9 +17329,9 @@
   <programme start="20261224233000 +0000" stop="20261225002000 +0000" channel="history.br">
     <title lang="pt">Alienígenas do Passado</title>
   </programme>
-  <programme start="20261222215700 +0000" stop="20261222221900 +0000" channel="id.br">
-    <title lang="pt">Crimes Que Viralizaram</title>
-    <desc lang="pt">O alarme é acionado e um homem corre para confrontar dois assaltantes. Mãe e filho são salvos de um invasor quando seu Dogue Alemão de 55 quilos entra em ação.</desc>
+  <programme start="20261225002000 +0000" stop="20261225011000 +0000" channel="history.br">
+    <title lang="pt">Alienígenas do Passado</title>
+    <desc lang="pt">Nas ilhas mediterrâneas de Malta existem fabulosas estruturas megalíticas de origem ainda misteriosa. Compõem um vasto complexo subterrâneo contendo os restos do que alguns acreditam serem seres de outro planeta.</desc>
     <category lang="pt">Documentário</category>
   </programme>
   <programme start="20261222221900 +0000" stop="20261222224100 +0000" channel="id.br">
@@ -19931,80 +18938,6 @@
   </programme>
   <programme start="20261225000200 +0000" stop="20261225003900 +0000" channel="multishow.br">
     <title lang="pt">Sessão Nostalgia - A Grande Família</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261222190000 +0000" stop="20261222230000 +0000" channel="national-geographic.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261222230000 +0000" stop="20261223030000 +0000" channel="national-geographic.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223030000 +0000" stop="20261223070000 +0000" channel="national-geographic.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223070000 +0000" stop="20261223110000 +0000" channel="national-geographic.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223110000 +0000" stop="20261223150000 +0000" channel="national-geographic.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223150000 +0000" stop="20261223190000 +0000" channel="national-geographic.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223190000 +0000" stop="20261223230000 +0000" channel="national-geographic.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223230000 +0000" stop="20261224030000 +0000" channel="national-geographic.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224030000 +0000" stop="20261224070000 +0000" channel="national-geographic.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224070000 +0000" stop="20261224110000 +0000" channel="national-geographic.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224110000 +0000" stop="20261224150000 +0000" channel="national-geographic.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224150000 +0000" stop="20261224190000 +0000" channel="national-geographic.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224190000 +0000" stop="20261224230000 +0000" channel="national-geographic.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261225030000 +0000" channel="national-geographic.br">
-    <title lang="pt">COMUNICADO IMPORTANTE</title>
-    <desc lang="pt">Por decisão da programadora, este canal foi descontinuado de todo o território Brasileiro.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261222215500 +0000" stop="20261222222200 +0000" channel="off.br">
-    <title lang="pt">Mar E Música</title>
     <category lang="pt">Séries</category>
   </programme>
   <programme start="20261222222200 +0000" stop="20261222230000 +0000" channel="off.br">
@@ -25372,431 +24305,6 @@
     <title lang="pt">Nosso Mural de Natal</title>
     <category lang="pt">Filme</category>
   </programme>
-  <programme start="20261222220000 +0000" stop="20261222225000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261222225000 +0000" stop="20261222234000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261222234000 +0000" stop="20261223003000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223003000 +0000" stop="20261223012000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223012000 +0000" stop="20261223021000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223021000 +0000" stop="20261223030000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223030000 +0000" stop="20261223060000 +0000" channel="syfy.br">
-    <title lang="pt">Joias Vip</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261223060000 +0000" stop="20261223064500 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-    <desc lang="pt">Quando um reporter de jornal é atingido enquanto pegava carona com Jamie e Eddie na patrulha, Frank coloca Danny e Baez para procurar o atirador.</desc>
-    <category lang="pt">Ação</category>
-  </programme>
-  <programme start="20261223064500 +0000" stop="20261223073000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-    <desc lang="pt">Erin descobre que um de seus informantes pode perder a proteção à testemunha por falar a verdade sobre um assassinato.</desc>
-    <category lang="pt">Ação</category>
-  </programme>
-  <programme start="20261223073000 +0000" stop="20261223081500 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-    <desc lang="pt">Danny se junta na procura por dois fugitivos depois que um deles alega ser inocente.</desc>
-    <category lang="pt">Ação</category>
-  </programme>
-  <programme start="20261223081500 +0000" stop="20261223090000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223090000 +0000" stop="20261223094500 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223094500 +0000" stop="20261223103000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223103000 +0000" stop="20261223111500 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223111500 +0000" stop="20261223120000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223120000 +0000" stop="20261223125000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223125000 +0000" stop="20261223134000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223134000 +0000" stop="20261223143000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223143000 +0000" stop="20261223152000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223152000 +0000" stop="20261223161000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223161000 +0000" stop="20261223170000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223170000 +0000" stop="20261223175000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223175000 +0000" stop="20261223184000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223184000 +0000" stop="20261223193000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223193000 +0000" stop="20261223202000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223202000 +0000" stop="20261223211000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223211000 +0000" stop="20261223220000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223220000 +0000" stop="20261223225000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223225000 +0000" stop="20261223234000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261223234000 +0000" stop="20261224003000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224003000 +0000" stop="20261224012000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224012000 +0000" stop="20261224021000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224021000 +0000" stop="20261224030000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224030000 +0000" stop="20261224060000 +0000" channel="syfy.br">
-    <title lang="pt">Joias Vip</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <category lang="pt">Diversos</category>
-  </programme>
-  <programme start="20261224060000 +0000" stop="20261224064500 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224064500 +0000" stop="20261224073000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224073000 +0000" stop="20261224081500 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224081500 +0000" stop="20261224090000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224090000 +0000" stop="20261224094500 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224094500 +0000" stop="20261224103000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224103000 +0000" stop="20261224111500 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224111500 +0000" stop="20261224120000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224120000 +0000" stop="20261224125000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224125000 +0000" stop="20261224134000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224134000 +0000" stop="20261224143000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224143000 +0000" stop="20261224152000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224152000 +0000" stop="20261224161000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224161000 +0000" stop="20261224170000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224170000 +0000" stop="20261224175000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224175000 +0000" stop="20261224184000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224184000 +0000" stop="20261224193000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224193000 +0000" stop="20261224202000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224202000 +0000" stop="20261224211000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224211000 +0000" stop="20261224220000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224225000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224225000 +0000" stop="20261224234000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261224234000 +0000" stop="20261225003000 +0000" channel="syfy.br">
-    <title lang="pt">Blue Bloods</title>
-  </programme>
-  <programme start="20261222221600 +0000" stop="20261222230400 +0000" channel="tbs.br">
-    <title lang="pt">Meu Lar, Meu Destino</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261222230400 +0000" stop="20261222235300 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261222235300 +0000" stop="20261223004200 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223004200 +0000" stop="20261223013000 +0000" channel="tbs.br">
-    <title lang="pt">Um Milagre</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223013000 +0000" stop="20261223021800 +0000" channel="tbs.br">
-    <title lang="pt">Será Isso Amor?</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223021800 +0000" stop="20261223030700 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223030700 +0000" stop="20261223035600 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223035600 +0000" stop="20261223044500 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223044500 +0000" stop="20261223053300 +0000" channel="tbs.br">
-    <title lang="pt">Meu Lar, Meu Destino</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223053300 +0000" stop="20261223062100 +0000" channel="tbs.br">
-    <title lang="pt">Meu Lar, Meu Destino</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223062100 +0000" stop="20261223071400 +0000" channel="tbs.br">
-    <title lang="pt">Meu Lar, Meu Destino</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223071400 +0000" stop="20261223080700 +0000" channel="tbs.br">
-    <title lang="pt">Amor Sem Fim</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223080700 +0000" stop="20261223090000 +0000" channel="tbs.br">
-    <title lang="pt">Amor Sem Fim</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223090000 +0000" stop="20261223095600 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223095600 +0000" stop="20261223104900 +0000" channel="tbs.br">
-    <title lang="pt">Um Milagre</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223104900 +0000" stop="20261223114200 +0000" channel="tbs.br">
-    <title lang="pt">Um Milagre</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223114200 +0000" stop="20261223123500 +0000" channel="tbs.br">
-    <title lang="pt">Amor Sem Fim</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223123500 +0000" stop="20261223132500 +0000" channel="tbs.br">
-    <title lang="pt">Amor Sem Fim</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223132500 +0000" stop="20261223141300 +0000" channel="tbs.br">
-    <title lang="pt">Meu Lar, Meu Destino</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223141300 +0000" stop="20261223150100 +0000" channel="tbs.br">
-    <title lang="pt">Meu Lar, Meu Destino</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223150100 +0000" stop="20261223154900 +0000" channel="tbs.br">
-    <title lang="pt">Meu Lar, Meu Destino</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223154900 +0000" stop="20261223163800 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223163800 +0000" stop="20261223172700 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223172700 +0000" stop="20261223181600 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223181600 +0000" stop="20261223190400 +0000" channel="tbs.br">
-    <title lang="pt">Será Isso Amor?</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223190400 +0000" stop="20261223195200 +0000" channel="tbs.br">
-    <title lang="pt">Será Isso Amor?</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223195200 +0000" stop="20261223204000 +0000" channel="tbs.br">
-    <title lang="pt">Um Milagre</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223204000 +0000" stop="20261223212800 +0000" channel="tbs.br">
-    <title lang="pt">Um Milagre</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223212800 +0000" stop="20261223221600 +0000" channel="tbs.br">
-    <title lang="pt">Amor Sem Fim</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223221600 +0000" stop="20261223230400 +0000" channel="tbs.br">
-    <title lang="pt">Meu Lar, Meu Destino</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223230400 +0000" stop="20261223235300 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261223235300 +0000" stop="20261224004200 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224004200 +0000" stop="20261224013000 +0000" channel="tbs.br">
-    <title lang="pt">Um Milagre</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224013000 +0000" stop="20261224021800 +0000" channel="tbs.br">
-    <title lang="pt">Será Isso Amor?</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224021800 +0000" stop="20261224030700 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224030700 +0000" stop="20261224035600 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224035600 +0000" stop="20261224044500 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224044500 +0000" stop="20261224053300 +0000" channel="tbs.br">
-    <title lang="pt">Meu Lar, Meu Destino</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224053300 +0000" stop="20261224062100 +0000" channel="tbs.br">
-    <title lang="pt">Meu Lar, Meu Destino</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224062100 +0000" stop="20261224071400 +0000" channel="tbs.br">
-    <title lang="pt">Meu Lar, Meu Destino</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224071400 +0000" stop="20261224080700 +0000" channel="tbs.br">
-    <title lang="pt">Amor Sem Fim</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224080700 +0000" stop="20261224090000 +0000" channel="tbs.br">
-    <title lang="pt">Amor Sem Fim</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224090000 +0000" stop="20261224095600 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224095600 +0000" stop="20261224104900 +0000" channel="tbs.br">
-    <title lang="pt">Um Milagre</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224104900 +0000" stop="20261224114200 +0000" channel="tbs.br">
-    <title lang="pt">Um Milagre</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224114200 +0000" stop="20261224123500 +0000" channel="tbs.br">
-    <title lang="pt">Amor Sem Fim</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224123500 +0000" stop="20261224132500 +0000" channel="tbs.br">
-    <title lang="pt">Amor Sem Fim</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224132500 +0000" stop="20261224141300 +0000" channel="tbs.br">
-    <title lang="pt">Meu Lar, Meu Destino</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224141300 +0000" stop="20261224150100 +0000" channel="tbs.br">
-    <title lang="pt">Meu Lar, Meu Destino</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224150100 +0000" stop="20261224154900 +0000" channel="tbs.br">
-    <title lang="pt">Meu Lar, Meu Destino</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224154900 +0000" stop="20261224163800 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224163800 +0000" stop="20261224172700 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224172700 +0000" stop="20261224181600 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224181600 +0000" stop="20261224190400 +0000" channel="tbs.br">
-    <title lang="pt">Será Isso Amor?</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224190400 +0000" stop="20261224195200 +0000" channel="tbs.br">
-    <title lang="pt">Será Isso Amor?</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224195200 +0000" stop="20261224204000 +0000" channel="tbs.br">
-    <title lang="pt">Um Milagre</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224204000 +0000" stop="20261224212800 +0000" channel="tbs.br">
-    <title lang="pt">Um Milagre</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224212800 +0000" stop="20261224221600 +0000" channel="tbs.br">
-    <title lang="pt">Amor Sem Fim</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224221600 +0000" stop="20261224230400 +0000" channel="tbs.br">
-    <title lang="pt">Meu Lar, Meu Destino</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224230400 +0000" stop="20261224235300 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
-  <programme start="20261224235300 +0000" stop="20261225004200 +0000" channel="tbs.br">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries</category>
-  </programme>
   <programme start="20261222213900 +0000" stop="20261222232700 +0000" channel="tcm.br">
     <title lang="pt">Saudosa Maloca</title>
   </programme>
@@ -26718,10 +25226,6 @@
     <title lang="pt">Maratona Crepúsculo: A Saga Crepúsculo: Eclipse</title>
     <category lang="pt">Filme</category>
   </programme>
-  <programme start="20261222215900 +0000" stop="20261222222100 +0000" channel="tlc.br">
-    <title lang="pt">O Vestido Ideal</title>
-    <category lang="pt">Séries</category>
-  </programme>
   <programme start="20261222222100 +0000" stop="20261222230500 +0000" channel="tlc.br">
     <title lang="pt">O Vestido Ideal: América</title>
     <category lang="pt">Séries</category>
@@ -27375,11 +25879,6 @@
     <desc lang="pt">Asya e Volkan recebem notícias da escola de Ali. Derya e Hakan falam sobre a oferta de Volkan. Derin encontra um velho amigo. Bahar escuta a esposa de Hakan e Bahar.</desc>
     <category lang="pt">Drama</category>
   </programme>
-  <programme start="20261222213000 +0000" stop="20261222221900 +0000" channel="tnt-series.br">
-    <title lang="pt">Cold Case</title>
-    <desc lang="pt">Depois de determinar a identidade do serial killer (e algumas de suas vítimas em potencial), a equipe e o FBI trabalham juntos para prendê-lo, enquanto tentam localizar e proteger as pessoas que ele planeja matar.</desc>
-    <category lang="pt">Policial</category>
-  </programme>
   <programme start="20261222221900 +0000" stop="20261222230600 +0000" channel="tnt-series.br">
     <title lang="pt">Cold Case</title>
     <desc lang="pt">Rush e o agente do FBI, Ryan Cavanaugh, descobrem que se sentem atraídos um pelo outro, enquanto investigam um caso de assassinato, ocorrido em 1969, de um soldado em Woodstock.</desc>
@@ -28028,10 +26527,6 @@
     <title lang="pt">Pets: A Vida Secreta dos Bichos 2</title>
     <desc lang="pt">Nova York. A vida de Max e Duke muda bastante quando sua dona tem um filho. De início eles não gostam nem um pouco deste pequeno ser que divide a atenção, mas aos poucos ele os conquista.</desc>
     <category lang="pt">Animação</category>
-  </programme>
-  <programme start="20261222220800 +0000" stop="20261222222000 +0000" channel="tooncast.br">
-    <title lang="pt">O Acampamento de Lazlo</title>
-    <category lang="pt">Infantil</category>
   </programme>
   <programme start="20261222222000 +0000" stop="20261222223000 +0000" channel="tooncast.br">
     <title lang="pt">O Acampamento de Lazlo</title>
@@ -29042,6 +27537,10 @@
     <category lang="pt">Infantil</category>
   </programme>
   <programme start="20261225001200 +0000" stop="20261225001900 +0000" channel="tooncast.br">
+    <title lang="pt">Hi Hi Puffy Ami Yumi</title>
+    <category lang="pt">Infantil</category>
+  </programme>
+  <programme start="20261225001900 +0000" stop="20261225002600 +0000" channel="tooncast.br">
     <title lang="pt">Hi Hi Puffy Ami Yumi</title>
     <category lang="pt">Infantil</category>
   </programme>
@@ -31094,11 +29593,6 @@
     <title lang="pt">Novena dos Filhos do Pai Eterno</title>
     <desc lang="pt">Padre João Paulo dos Santos reza a Novena dos Filhos do Pai Eterno.</desc>
     <category lang="pt">Religião</category>
-  </programme>
-  <programme start="20261222221500 +0000" stop="20261222222000 +0000" channel="tv-ra-tim-bum.br">
-    <title lang="pt">Contos Rá Tim Bum</title>
-    <desc lang="pt">Contos Rá Tim Bum é um programa de contação de histórias que vai estimular o conhecimento e a afetividade das crianças.</desc>
-    <category lang="pt">Infantil</category>
   </programme>
   <programme start="20261222222000 +0000" stop="20261222223500 +0000" channel="tv-ra-tim-bum.br">
     <title lang="pt">Yoga Com Histórias</title>
@@ -33794,14 +32288,6 @@
   <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="woohoo.br">
     <title lang="pt">Saindo na Trip</title>
     <category lang="pt">Variedades</category>
-  </programme>
-  <programme start="20261222221700 +0000" stop="20261222221900 +0000" channel="zoomoo.br">
-    <title lang="pt">Tina Curiosa</title>
-    <desc lang="pt">Professor Caco Vai Explicar Para Tina Porque Temos Que Ir Para A Escola.</desc>
-    <category lang="pt">Infantil</category>
-  </programme>
-  <programme start="20261222221900 +0000" stop="20261222222100 +0000" channel="zoomoo.br">
-    <title lang="pt">Tina Curiosa</title>
   </programme>
   <programme start="20261222222200 +0000" stop="20261222222500 +0000" channel="zoomoo.br">
     <title lang="pt">Tina Curiosa</title>
